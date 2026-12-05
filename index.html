@@ -1,0 +1,1608 @@
+<!DOCTYPE html>
+<html lang="si" class="scroll-smooth">
+<head>
+  <meta name="google-site-verification" content="uoscTH5_3lCErPeH4UDAoeabxxDyZ5MPZA7VuDqQHn8" />
+  <meta name="google-site-verification" content="...">
+  <meta charset="UTF-8" />
+  <meta name="google-site-verification" content="...">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>SN Multi-Tech Enterprise (Pvt) Ltd</title>  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter + Noto Sans Sinhala -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Sinhala:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              950: '#06111d',
+              900: '#0b1c2e',
+              800: '#122b45',
+              700: '#1c3f63',
+            },
+            ambergold: {
+              400: '#fbbf24',
+              500: '#f59e0b',
+              600: '#d97706',
+              700: '#b45309',
+            }
+          },
+          fontFamily: {
+            sans: ['"Noto Sans Sinhala"', 'Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            display: ['Inter', '"Noto Sans Sinhala"', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Custom subtle visual polish & print-to-PDF optimization */
+    body {
+      background-color: #ffffff;
+      color: #0f172a;
+      overflow-x: hidden;
+    }
+
+    .hero-pattern {
+      background-color: #0b1c2e;
+      background-image:
+        radial-gradient(circle at 85% 20%, rgba(245, 158, 11, 0.16) 0%, transparent 45%),
+        radial-gradient(circle at 15% 80%, rgba(56, 189, 248, 0.12) 0%, transparent 45%),
+        linear-gradient(135deg, #071320 0%, #0f2942 55%, #163859 100%);
+    }
+
+    .card-hover {
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+    .card-hover:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 32px -12px rgba(11, 28, 46, 0.16);
+      border-color: rgba(245, 158, 11, 0.55);
+    }
+
+    .gallery-img {
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      width: 100%;
+      transition: transform 0.35s ease;
+    }
+    .gallery-card:hover .gallery-img {
+      transform: scale(1.04);
+    }
+
+    /* Smooth modal / lightbox animation */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.97); }
+      to { opacity: 1; transform: scale(1); }
+    }
+    .modal-animate {
+      animation: fadeIn 0.2s ease-out forwards;
+    }
+
+    /* Print / Save as PDF clean styling */
+    @media print {
+      .no-print {
+        display: none !important;
+      }
+      body {
+        background: #ffffff !important;
+        color: #0f172a !important;
+        font-size: 10.5pt;
+      }
+      .hero-pattern {
+        background: #0b1c2e !important;
+        color: #ffffff !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      section {
+        break-inside: avoid;
+        page-break-inside: avoid;
+        padding-top: 24px !important;
+        padding-bottom: 24px !important;
+      }
+      .card-hover, .gallery-card {
+        box-shadow: none !important;
+        transform: none !important;
+        break-inside: avoid;
+      }
+      a[href^="http"]::after, a[href^="mailto"]::after, a[href^="tel"]::after {
+        content: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-amber-500 selection:text-white">
+
+  <!-- Sticky Top Navigation Bar -->
+  <header id="topNav" class="sticky top-0 z-40 bg-navy-900/95 backdrop-blur-md border-b border-white/10 text-white shadow-lg no-print">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-18 gap-2">
+        <!-- Brand Logo & Name -->
+        <a href="#hero" class="flex items-center gap-3 min-w-0 group">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-amber-400 to-amber-600 text-navy-950 font-extrabold flex items-center justify-center shadow-md shrink-0 group-hover:scale-105 transition-transform">
+            SN
+          </div>
+          <div class="min-w-0">
+            <div class="font-display font-bold text-sm sm:text-base tracking-tight text-white truncate">
+              SN Multi-Tech Enterprise (Pvt) Ltd
+            </div>
+            <div id="navSubtext" class="text-[11px] text-amber-300/90 truncate">
+              ELV • ආරක්ෂක • ජාල • සිවිල් • ඉදිකිරීම්
+            </div>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center gap-5 text-sm font-medium text-slate-200">
+          <a href="#about" data-i18n="nav_about" class="hover:text-amber-400 transition-colors py-1">අප ගැන</a>
+          <a href="#services" data-i18n="nav_services" class="hover:text-amber-400 transition-colors py-1">සේවාවන්</a>
+          <a href="#experience" data-i18n="nav_experience" class="hover:text-amber-400 transition-colors py-1">පළපුරුද්ද</a>
+          <a href="#gallery" data-i18n="nav_gallery" class="hover:text-amber-400 transition-colors py-1">ව්‍යාපෘති ගැලරිය</a>
+          <a href="#why-us" data-i18n="nav_why" class="hover:text-amber-400 transition-colors py-1">ඇයි අපි</a>
+          <a href="#contact" data-i18n="nav_contact" class="hover:text-amber-400 transition-colors py-1">සම්බන්ධ වන්න</a>
+        </nav>
+
+        <!-- Action Controls: Language Toggle, Print PDF & Mobile Menu Button -->
+        <div class="flex items-center gap-2 shrink-0">
+          <!-- Language Toggle (Default Sinhala -> English) -->
+          <button
+            id="langToggleBtn"
+            type="button"
+            onclick="toggleLanguage()"
+            aria-label="Switch Language between Sinhala and English"
+            class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 border border-amber-400/50 text-xs sm:text-sm font-semibold text-amber-300 flex items-center gap-1.5 transition cursor-pointer"
+          >
+            <svg class="w-4 h-4 text-amber-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9.004 9.004 0 008.716-6.747M12 21a9.004 9.004 0 01-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 017.843 4.582M12 3a8.997 8.997 0 00-7.843 4.582m15.686 0A11.953 11.953 0 0112 10.5c-2.998 0-5.74-1.1-7.843-2.918m15.686 0A8.959 8.959 0 0121 12c0 .778-.099 1.533-.284 2.253m0 0A17.919 17.919 0 0112 16.5c-3.162 0-6.133-.815-8.716-2.247m0 0A9.015 9.015 0 013 12c0-1.605.42-3.113 1.157-4.418" />
+            </svg>
+            <span id="langToggleLabel">English</span>
+          </button>
+
+          <!-- Print / Save as PDF Button -->
+          <button
+            id="printPdfBtn"
+            type="button"
+            onclick="handlePrintPdf()"
+            title="Save as PDF / Print"
+            class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-navy-950 text-xs sm:text-sm font-bold shadow transition cursor-pointer"
+          >
+            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" />
+            </svg>
+            <span data-i18n="btn_pdf">PDF සුරකින්න</span>
+          </button>
+
+          <!-- Mobile Hamburger Button -->
+          <button
+            id="mobileMenuBtn"
+            type="button"
+            onclick="toggleMobileMenu()"
+            aria-label="Toggle Menu"
+            class="lg:hidden p-2 rounded-lg text-slate-200 hover:bg-white/10 hover:text-amber-400 transition cursor-pointer"
+          >
+            <svg id="menuIconOpen" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+            <svg id="menuIconClose" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Dropdown Menu -->
+      <div id="mobileMenu" class="hidden lg:hidden pb-4 pt-2 border-t border-white/10 space-y-1">
+        <a href="#about" onclick="closeMobileMenu()" data-i18n="nav_about" class="block px-3 py-2 rounded-lg text-sm font-medium text-slate-200 hover:bg-white/10 hover:text-amber-400">අප ගැන</a>
+        <a href="#services" onclick="closeMobileMenu()" data-i18n="nav_services" class="block px-3 py-2 rounded-lg text-sm font-medium text-slate-200 hover:bg-white/10 hover:text-amber-400">සේවාවන්</a>
+        <a href="#experience" onclick="closeMobileMenu()" data-i18n="nav_experience" class="block px-3 py-2 rounded-lg text-sm font-medium text-slate-200 hover:bg-white/10 hover:text-amber-400">පළපුරුද්ද</a>
+        <a href="#gallery" onclick="closeMobileMenu()" data-i18n="nav_gallery" class="block px-3 py-2 rounded-lg text-sm font-medium text-slate-200 hover:bg-white/10 hover:text-amber-400">ව්‍යාපෘති ගැලරිය</a>
+        <a href="#why-us" onclick="closeMobileMenu()" data-i18n="nav_why" class="block px-3 py-2 rounded-lg text-sm font-medium text-slate-200 hover:bg-white/10 hover:text-amber-400">ඇයි අපි</a>
+        <a href="#contact" onclick="closeMobileMenu()" data-i18n="nav_contact" class="block px-3 py-2 rounded-lg text-sm font-medium text-slate-200 hover:bg-white/10 hover:text-amber-400">සම්බන්ධ වන්න</a>
+        <div class="pt-2 px-3">
+          <button
+            type="button"
+            onclick="closeMobileMenu(); handlePrintPdf();"
+            class="w-full py-2 px-3 rounded-lg bg-amber-500 hover:bg-amber-400 text-navy-950 text-sm font-bold flex items-center justify-center gap-2 cursor-pointer"
+          >
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" />
+            </svg>
+            <span data-i18n="btn_pdf">PDF සුරකින්න</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- 1. HERO SECTION -->
+  <section id="hero" class="hero-pattern text-white relative overflow-hidden py-16 sm:py-24 lg:py-28">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid lg:grid-cols-12 gap-10 items-center">
+        <!-- Left Hero Copy -->
+        <div class="lg:col-span-8 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/15 border border-amber-400/40 text-amber-300 text-xs sm:text-sm font-semibold">
+            <span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
+            <span data-i18n="hero_badge">විශ්වාසනීය තාක්ෂණික සහ යටිතල පහසුකම් කොන්ත්‍රාත්කරු</span>
+          </div>
+
+          <h1 class="font-display text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight text-white">
+            SN Multi-Tech Enterprise <span class="text-amber-400">(Pvt) Ltd</span>
+          </h1>
+
+          <p data-i18n="hero_tagline" class="text-lg sm:text-xl lg:text-2xl font-medium text-slate-200 leading-relaxed max-w-3xl">
+            ඒකාබද්ධ ELV, ආරක්ෂක පද්ධති, ජාල කේබල්කරණ, සිවිල් යටිතල පහසුකම් සහ විශේෂිත ඉදිකිරීම්
+          </p>
+
+          <p data-i18n="hero_desc" class="text-sm sm:text-base text-slate-300/90 leading-relaxed max-w-2xl">
+            ජල විදුලි බලාගාර, වේලි පරිශ්‍ර, බැංකු ශාඛා, රාජ්‍ය ආයතන සහ වාණිජ කාර්යාල සඳහා ඉහළ තාක්ෂණික ගුණාත්මකභාවයෙන්, ආරක්ෂාවෙන් සහ නියමිත කාලසටහනට අනුව සම්පූර්ණ ව්‍යාපෘති ක්‍රියාත්මක කරනු ලැබේ.
+          </p>
+
+          <!-- Quick Navigation & Quote Buttons -->
+          <div class="flex flex-wrap items-center gap-3 sm:gap-4 pt-2 no-print">
+            <a href="#contact" class="px-6 py-3.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-navy-950 font-bold text-sm sm:text-base shadow-lg shadow-amber-500/25 flex items-center gap-2 transition">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+              </svg>
+              <span data-i18n="hero_cta_quote">මිල ගණන් ඉල්ලන්න (Request Quote)</span>
+            </a>
+
+            <a href="#gallery" class="px-5 py-3.5 rounded-xl bg-white/10 hover:bg-white/15 border border-white/20 text-white font-semibold text-sm sm:text-base flex items-center gap-2 transition">
+              <svg class="w-5 h-5 text-amber-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+              </svg>
+              <span data-i18n="hero_cta_gallery">ව්‍යාපෘති ගැලරිය බලන්න</span>
+            </a>
+
+            <a href="#services" class="px-5 py-3.5 rounded-xl bg-navy-800/80 hover:bg-navy-700 border border-slate-700 text-slate-200 font-semibold text-sm sm:text-base transition">
+              <span data-i18n="hero_cta_services">සේවාවන්</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Quick Highlights Card -->
+        <div class="lg:col-span-4">
+          <div class="rounded-2xl bg-white/8 backdrop-blur-md border border-white/15 p-6 sm:p-7 space-y-5 shadow-2xl">
+            <div class="flex items-center justify-between border-b border-white/10 pb-4">
+              <span data-i18n="hero_card_title" class="text-sm font-bold uppercase tracking-wider text-amber-400">ක්ෂේත්‍ර සාරාංශය</span>
+              <span class="text-xs px-2.5 py-1 rounded-md bg-emerald-500/20 text-emerald-300 font-semibold">B2B &amp; Infra</span>
+            </div>
+
+            <div class="grid grid-cols-2 gap-4">
+              <div class="p-3.5 rounded-xl bg-navy-950/60 border border-white/10">
+                <div class="text-2xl sm:text-3xl font-extrabold text-amber-400">40+</div>
+                <div data-i18n="stat_branches" class="text-xs text-slate-300 mt-1">බැංකු ශාඛා Alarm පද්ධති</div>
+              </div>
+              <div class="p-3.5 rounded-xl bg-navy-950/60 border border-white/10">
+                <div class="text-2xl sm:text-3xl font-extrabold text-amber-400">24/7</div>
+                <div data-i18n="stat_ops" class="text-xs text-slate-300 mt-1">දිවා / රාත්‍රී භූමි මෙහෙයුම්</div>
+              </div>
+              <div class="p-3.5 rounded-xl bg-navy-950/60 border border-white/10">
+                <div class="text-lg sm:text-xl font-extrabold text-white">Cat 6 / 6A</div>
+                <div data-i18n="stat_cabling" class="text-xs text-slate-300 mt-1">STP, UTP &amp; Fiber Cabling</div>
+              </div>
+              <div class="p-3.5 rounded-xl bg-navy-950/60 border border-white/10">
+                <div class="text-lg sm:text-xl font-extrabold text-white">ELV &amp; Civil</div>
+                <div data-i18n="stat_full" class="text-xs text-slate-300 mt-1">සම්පූර්ණ ව්‍යාපෘති භාරදීම</div>
+              </div>
+            </div>
+
+            <div class="pt-2 border-t border-white/10 text-xs text-slate-300 flex items-center justify-between gap-2">
+              <span>📞 076-7904849</span>
+              <span class="truncate">✉️ Contractionssn@gmail.com</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. ABOUT US, VISION & MISSION -->
+  <section id="about" class="py-16 sm:py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-12">
+        <span data-i18n="about_kicker" class="text-xs sm:text-sm font-bold uppercase tracking-widest text-amber-600">සමාගම් හැඳින්වීම</span>
+        <h2 data-i18n="about_title" class="font-display text-2xl sm:text-4xl font-extrabold text-navy-900 mt-1.5">අප ගැන (About Us)</h2>
+        <p data-i18n="about_p1" class="mt-4 text-slate-600 text-base sm:text-lg leading-relaxed">
+          <strong>SN Multi-Tech Enterprise (Pvt) Ltd</strong> යනු වාණිජ, ආයතනික සහ විශේෂිත ක්ෂේත්‍ර සඳහා විශ්වාසදායක, ප්‍රමිතියෙන් යුතු සහ පිරිවැය-ඵලදායී තාක්ෂණික කොන්ත්‍රාත් සහ යටිතල පහසුකම් සේවා සපයන ආයතනයකි. ඉලෙක්ට්‍රොනික ආරක්ෂක පද්ධති සහ ජාල කේබල්කරණයේ සිට සිවිල් භූමි කටයුතු සහ විශේෂිත ශබ්ද පාලන (Acoustic) හෝ ස්ටුඩියෝ ඉදිකිරීම් දක්වා, තාක්ෂණික ගුණාත්මකභාවය, ආරක්ෂාව සහ නියමිත කාලසටහන් පිළිපදිමින් අපි ව්‍යාපෘති සිදු කරමු.
+        </p>
+      </div>
+
+      <!-- Vision & Mission Cards -->
+      <div class="grid md:grid-cols-2 gap-6 sm:gap-8">
+        <div class="rounded-2xl bg-slate-50 border border-slate-200 p-7 sm:p-8 border-l-4 border-l-navy-900 card-hover">
+          <div class="w-11 h-11 rounded-xl bg-navy-900 text-amber-400 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+            </svg>
+          </div>
+          <h3 data-i18n="vision_title" class="font-display text-xl sm:text-2xl font-bold text-navy-900">දැක්ම (Vision)</h3>
+          <p data-i18n="vision_desc" class="mt-3 text-slate-600 leading-relaxed">
+            ඉංජිනේරු විශ්වාසනීයත්වය, වැඩ නිමාවේ ගුණාත්මකභාවය සහ නියමිත වේලාවට ව්‍යාපෘති භාරදීම වෙනුවෙන් ප්‍රචලිත, විශ්වාසවන්ත තාක්ෂණික කොන්ත්‍රාත් හවුල්කරුවකු වීම.
+          </p>
+        </div>
+
+        <div class="rounded-2xl bg-slate-50 border border-slate-200 p-7 sm:p-8 border-l-4 border-l-amber-500 card-hover">
+          <div class="w-11 h-11 rounded-xl bg-amber-500 text-navy-950 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <h3 data-i18n="mission_title" class="font-display text-xl sm:text-2xl font-bold text-navy-900">මෙහෙවර (Mission)</h3>
+          <p data-i18n="mission_desc" class="mt-3 text-slate-600 leading-relaxed">
+            සේවාදායකයන්ගේ මෙහෙයුම් අඛණ්ඩතාව සහ වර්ධනය ශක්තිමත් කරන ප්‍රායෝගික, කල් පවතින සහ ප්‍රමිතීන්ට අනුකූල ආරක්ෂක, කේබල්කරණ, සිවිල් සහ විශේෂිත ඉදිකිරීම් විසඳුම් ලබා දීම.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. CORE SERVICES -->
+  <section id="services" class="py-16 sm:py-20 bg-slate-50 border-y border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
+        <div>
+          <span data-i18n="services_kicker" class="text-xs sm:text-sm font-bold uppercase tracking-widest text-amber-600">අපගේ සේවාවන්</span>
+          <h2 data-i18n="services_title" class="font-display text-2xl sm:text-4xl font-extrabold text-navy-900 mt-1.5">ප්‍රධාන සේවා (Core Services)</h2>
+        </div>
+        <p data-i18n="services_sub" class="text-slate-600 text-sm sm:text-base max-w-xl">
+          සැලසුම් කිරීමේ සිට සවි කිරීම සහ පරීක්ෂා කිරීම දක්වා සම්පූර්ණ තාක්ෂණික විසඳුම්.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Service 1: CCTV & Electronic Security -->
+        <div class="rounded-2xl bg-white border border-slate-200 p-6 flex flex-col justify-between card-hover">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-navy-900 text-amber-400 flex items-center justify-center mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z" />
+              </svg>
+            </div>
+            <h3 data-i18n="srv1_title" class="font-display text-lg font-bold text-navy-900 mb-3">CCTV සහ ඉලෙක්ට්‍රොනික ආරක්ෂක පද්ධති</h3>
+            <p data-i18n="srv1_desc" class="text-slate-600 text-sm leading-relaxed">
+              IP සහ Analog CCTV කැමරා පද්ධති (PTZ සහ Bullet ඇතුළුව), Two-way audio කැමරා සහ ආයතනික ආරක්ෂක අනතුරු ඇඟවීමේ (Alarm) පද්ධති සවි කිරීම සහ ඒකාබද්ධ කිරීම.
+            </p>
+          </div>
+          <div class="mt-5 pt-3 border-t border-slate-100 text-xs font-semibold text-amber-700">
+            IP • Analog • PTZ • Alarm Systems
+          </div>
+        </div>
+
+        <!-- Service 2: Structured Network & Fiber Cabling -->
+        <div class="rounded-2xl bg-white border border-slate-200 p-6 flex flex-col justify-between card-hover">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-navy-900 text-amber-400 flex items-center justify-center mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2m-2-4h.01M17 16h.01" />
+              </svg>
+            </div>
+            <h3 data-i18n="srv2_title" class="font-display text-lg font-bold text-navy-900 mb-3">ජාල සහ ෆයිබර් කේබල්කරණ (Structured Cabling)</h3>
+            <p data-i18n="srv2_desc" class="text-slate-600 text-sm leading-relaxed">
+              Cat 6 U/UTP සහ Cat 6A STP කේබල් ඇදීම, ෆයිබර් ඔප්ටික් (Fiber Optic) කේබල් එළීම සහ Termination, මෙන්ම බහු-මහල් Equipment racks ස්ථානගත කිරීම සහ පිළිවෙළට සැකසීම.
+            </p>
+          </div>
+          <div class="mt-5 pt-3 border-t border-slate-100 text-xs font-semibold text-amber-700">
+            Cat 6 / Cat 6A STP • Fiber • Rack Dressing
+          </div>
+        </div>
+
+        <!-- Service 3: Civil & Site Infrastructure Works -->
+        <div class="rounded-2xl bg-white border border-slate-200 p-6 flex flex-col justify-between card-hover">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-navy-900 text-amber-400 flex items-center justify-center mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+              </svg>
+            </div>
+            <h3 data-i18n="srv3_title" class="font-display text-lg font-bold text-navy-900 mb-3">සිවිල් සහ භූමි යටිතල පහසුකම්</h3>
+            <p data-i18n="srv3_desc" class="text-slate-600 text-sm leading-relaxed">
+              Trenching සහ රාත්‍රී මුර Micro-trenching කටයුතු, Galvanized Iron (GI) conduit සහ Overhead piping, ශක්තිමත් කොන්ක්‍රීට් පාදම් (Concrete bases) සැකසීම සහ කණු (Pole erection) සිටුවීම.
+            </p>
+          </div>
+          <div class="mt-5 pt-3 border-t border-slate-100 text-xs font-semibold text-amber-700">
+            Micro-Trenching • GI Conduit • Poles &amp; Bases
+          </div>
+        </div>
+
+        <!-- Service 4: Acoustic, Studio & Specialist Interior Works -->
+        <div class="rounded-2xl bg-white border border-slate-200 p-6 flex flex-col justify-between card-hover">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-navy-900 text-amber-400 flex items-center justify-center mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z" />
+              </svg>
+            </div>
+            <h3 data-i18n="srv4_title" class="font-display text-lg font-bold text-navy-900 mb-3">Acoustic, Studio සහ විශේෂිත අභ්‍යන්තර ඉදිකිරීම්</h3>
+            <p data-i18n="srv4_desc" class="text-slate-600 text-sm leading-relaxed">
+              Acoustic නිමාව සහ Podcast studio ඉදිකිරීම්, Seamless cyclorama බිත්ති, වාණිජ සිවිලිම් සවි කිරීම් මෙන්ම Custom workstations, Glass partitions සහ Access control සහිත කාර්යාල අභ්‍යන්තර නිමාව.
+            </p>
+          </div>
+          <div class="mt-5 pt-3 border-t border-slate-100 text-xs font-semibold text-amber-700">
+            Acoustic &amp; Studio • Cyclorama • Office Interiors
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. KEY PROJECT EXPERIENCE & SECTOR EXPERTISE -->
+  <section id="experience" class="py-16 sm:py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-12">
+        <span data-i18n="exp_kicker" class="text-xs sm:text-sm font-bold uppercase tracking-widest text-amber-600">ව්‍යාපෘති පළපුරුද්ද</span>
+        <h2 data-i18n="exp_title" class="font-display text-2xl sm:text-4xl font-extrabold text-navy-900 mt-1.5">ප්‍රධාන ව්‍යාපෘති පළපුරුද්ද සහ ක්ෂේත්‍ර නිපුණතාව</h2>
+        <p data-i18n="exp_sub" class="mt-3 text-slate-600 text-base sm:text-lg leading-relaxed">
+          සෘජු සේවාදායක ව්‍යාපෘති සහ ආයතනික උප-කොන්ත්‍රාත් (Subcontracting) හවුල්කාරිත්වයන් හරහා පහත ක්ෂේත්‍රයන්හි අප විසින් සාර්ථකව ව්‍යාපෘති ක්‍රියාත්මක කර ඇත:
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Sector 1: Banking, Finance & Multi-Branch Rollouts -->
+        <div class="rounded-2xl bg-navy-900 text-white p-6 sm:p-7 flex flex-col justify-between shadow-lg">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 text-xs font-bold mb-4">40+ Branches</span>
+            <h3 data-i18n="sec1_title" class="font-display text-lg font-bold text-white mb-2.5">බැංකු, මූල්‍ය ආයතන සහ දීපව්‍යාප්ත ශාඛා</h3>
+            <p data-i18n="sec1_desc" class="text-slate-300 text-sm leading-relaxed">
+              දිවයින පුරා ශාඛා 40කට අධික සංඛ්‍යාවක ආරක්ෂක අනතුරු ඇඟවීමේ (Alarm) පද්ධති සවි කිරීම සහ ප්‍රාදේශීය හා නාගරික ශාඛාවල CCTV පද්ධති පුළුල් කිරීමේ ව්‍යාපෘති.
+            </p>
+          </div>
+          <div data-i18n="sec1_tag" class="mt-6 pt-3 border-t border-white/10 text-xs text-amber-300/90 font-medium">
+            Alarm Rollouts &amp; Branch CCTV
+          </div>
+        </div>
+
+        <!-- Sector 2: Government, Public Institutions & Museums -->
+        <div class="rounded-2xl bg-slate-50 border border-slate-200 p-6 sm:p-7 flex flex-col justify-between card-hover">
+          <div>
+            <span data-i18n="sec2_badge" class="inline-block px-3 py-1 rounded-full bg-navy-900/10 text-navy-900 text-xs font-bold mb-4">රාජ්‍ය හා පොදු ආයතන</span>
+            <h3 data-i18n="sec2_title" class="font-display text-lg font-bold text-navy-900 mb-2.5">රාජ්‍ය ආයතන, පොදු ස්ථාන සහ කෞතුකාගාර</h3>
+            <p data-i18n="sec2_desc" class="text-slate-600 text-sm leading-relaxed">
+              පොදු ආයතන, කෞතුකාගාර සංකීර්ණ සහ ආයතනික පරිශ්‍රයන් සඳහා ජාල කේබල්කරණය, බහු-මහල් Equipment rack ස්ථාපනය, IP කැමරා ජාල සහ එළිමහන් ආරක්ෂක කණු (Pole) පද්ධති සැකසීම.
+            </p>
+          </div>
+          <div data-i18n="sec2_tag" class="mt-6 pt-3 border-t border-slate-200 text-xs text-slate-500 font-medium">
+            Structured Cabling, Racks &amp; Security Poles
+          </div>
+        </div>
+
+        <!-- Sector 3: Commercial, Automotive & Industrial -->
+        <div class="rounded-2xl bg-slate-50 border border-slate-200 p-6 sm:p-7 flex flex-col justify-between card-hover">
+          <div>
+            <span data-i18n="sec3_badge" class="inline-block px-3 py-1 rounded-full bg-amber-500/15 text-amber-800 text-xs font-bold mb-4">වාණිජ හා කාර්මික</span>
+            <h3 data-i18n="sec3_title" class="font-display text-lg font-bold text-navy-900 mb-2.5">වාණිජ, මෝටර් රථ සහ කාර්මික පරිශ්‍ර</h3>
+            <p data-i18n="sec3_desc" class="text-slate-600 text-sm leading-relaxed">
+              සංකීර්ණ ජාල කේබල්කරණ (Cat 6 / Cat 6A STP සහ Fiber Optic), සිවිල් Trenching, රාත්‍රී මුර Micro-trenching, ජල විදුලි බලාගාර/වේලි ආරක්ෂාව සහ විශේෂිත CCTV පද්ධති සවි කිරීම.
+            </p>
+          </div>
+          <div data-i18n="sec3_tag" class="mt-6 pt-3 border-t border-slate-200 text-xs text-slate-500 font-medium">
+            Micro-Trenching, Fiber &amp; Hydropower/Dam Sites
+          </div>
+        </div>
+
+        <!-- Sector 4: Media, Broadcast & Studio Environments -->
+        <div class="rounded-2xl bg-slate-50 border border-slate-200 p-6 sm:p-7 flex flex-col justify-between card-hover">
+          <div>
+            <span data-i18n="sec4_badge" class="inline-block px-3 py-1 rounded-full bg-navy-900/10 text-navy-900 text-xs font-bold mb-4">මාධ්‍ය හා ස්ටුඩියෝ</span>
+            <h3 data-i18n="sec4_title" class="font-display text-lg font-bold text-navy-900 mb-2.5">මාධ්‍ය, විකාශන සහ ස්ටුඩියෝ පරිශ්‍ර</h3>
+            <p data-i18n="sec4_desc" class="text-slate-600 text-sm leading-relaxed">
+              ශබ්ද පාලනය කළ (Acoustic) Podcast ස්ටුඩියෝ, ශක්තිමත් Seamless cyclorama ස්ටුඩියෝ බිත්ති සහ නවීන කාර්යාල අභ්‍යන්තර (Interior) නිර්මාණ සහ ඉදිකිරීම්.
+            </p>
+          </div>
+          <div data-i18n="sec4_tag" class="mt-6 pt-3 border-t border-slate-200 text-xs text-slate-500 font-medium">
+            Acoustic Podcast Rooms, Cyclorama &amp; Interiors
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. PROJECT SHOWCASE & FILTERABLE GALLERY -->
+  <section id="gallery" class="py-16 sm:py-20 bg-slate-50 border-y border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
+        <div>
+          <span data-i18n="gal_kicker" class="text-xs sm:text-sm font-bold uppercase tracking-widest text-amber-600">නිම කළ ව්‍යාපෘති</span>
+          <h2 data-i18n="gal_title" class="font-display text-2xl sm:text-4xl font-extrabold text-navy-900 mt-1.5">ව්‍යාපෘති ගැලරිය (Project Showcase)</h2>
+          <p data-i18n="gal_sub" class="mt-2 text-slate-600 text-sm sm:text-base max-w-2xl">
+            ව්‍යාපෘති කාණ්ඩය අනුව පෙරහන් කරන්න හෝ ඕනෑම ඡායාරූපයක් මත Click කර විශාලව (Lightbox) විස්තර සහිතව බලන්න.
+          </p>
+        </div>
+        <div id="galleryCountBadge" class="text-xs sm:text-sm font-semibold text-navy-900 bg-white px-4 py-2 rounded-full border border-slate-200 shadow-sm self-start lg:self-auto">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+
+      <!-- Category Filter Tabs -->
+      <div id="filterTabs" role="tablist" aria-label="Project Categories" class="flex flex-wrap gap-2 mb-10 no-print">
+        <button type="button" data-category="all" onclick="setGalleryCategory('all')" class="filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition cursor-pointer bg-navy-900 text-white shadow">
+          <span data-i18n="cat_all">සියල්ල (All)</span>
+        </button>
+        <button type="button" data-category="puhulpola" onclick="setGalleryCategory('puhulpola')" class="filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition cursor-pointer bg-white text-slate-700 hover:bg-slate-100 border border-slate-200">
+          <span data-i18n="cat_puhulpola">පුහුල්පොල ඩෑම් (Puhulpola Dam)</span>
+        </button>
+        <button type="button" data-category="dyaraba" onclick="setGalleryCategory('dyaraba')" class="filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition cursor-pointer bg-white text-slate-700 hover:bg-slate-100 border border-slate-200">
+          <span data-i18n="cat_dyaraba">ඩයරබා ඩෑම් (Dyaraba Dam)</span>
+        </button>
+        <button type="button" data-category="interior" onclick="setGalleryCategory('interior')" class="filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition cursor-pointer bg-white text-slate-700 hover:bg-slate-100 border border-slate-200">
+          <span data-i18n="cat_interior">ඉන්ටීරිය ප්‍රොජෙක්ට් (Interior Project)</span>
+        </button>
+        <button type="button" data-category="network" onclick="setGalleryCategory('network')" class="filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition cursor-pointer bg-white text-slate-700 hover:bg-slate-100 border border-slate-200">
+          <span data-i18n="cat_network">Network &amp; CCTV</span>
+        </button>
+        <button type="button" data-category="ecopower" onclick="setGalleryCategory('ecopower')" class="filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition cursor-pointer bg-white text-slate-700 hover:bg-slate-100 border border-slate-200">
+          <span data-i18n="cat_ecopower">Eco Power Hydropower</span>
+        </button>
+      </div>
+
+      <!-- Gallery Grid Container -->
+      <div id="galleryGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Cards rendered dynamically via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. WHY CHOOSE US -->
+  <section id="why-us" class="py-16 sm:py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span data-i18n="why_kicker" class="text-xs sm:text-sm font-bold uppercase tracking-widest text-amber-600">අපගේ ශක්තීන්</span>
+        <h2 data-i18n="why_title" class="font-display text-2xl sm:text-4xl font-extrabold text-navy-900 mt-1.5">අපව තෝරා ගත යුත්තේ ඇයි? (Why Choose Us)</h2>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="rounded-2xl bg-slate-50 border border-slate-200 p-6 card-hover">
+          <div class="w-10 h-10 rounded-lg bg-amber-500/20 text-amber-700 font-extrabold flex items-center justify-center mb-4">01</div>
+          <h3 data-i18n="why1_title" class="font-display text-lg font-bold text-navy-900 mb-2">සම්පූර්ණ ව්‍යාපෘති ක්‍රියාත්මක කිරීම</h3>
+          <p data-i18n="why1_desc" class="text-slate-600 text-sm leading-relaxed">
+            සිවිල් සූදානම, කේබල් යටිතල පහසුකම් සහ පද්ධති ක්‍රියාත්මක කිරීම යන සියල්ල එක් කොන්ත්‍රාත්කරුවකු යටතේ සුමටව සම්බන්ධීකරණය කිරීම (End-to-End Execution).
+          </p>
+        </div>
+
+        <div class="rounded-2xl bg-slate-50 border border-slate-200 p-6 card-hover">
+          <div class="w-10 h-10 rounded-lg bg-amber-500/20 text-amber-700 font-extrabold flex items-center justify-center mb-4">02</div>
+          <h3 data-i18n="why2_title" class="font-display text-lg font-bold text-navy-900 mb-2">ගුණාත්මක ද්‍රව්‍ය සහ ප්‍රමිතීන්</h3>
+          <p data-i18n="why2_desc" class="text-slate-600 text-sm leading-relaxed">
+            දිගුකාලීන භාවිතයට ගැළපෙන විශ්වාසදායක උපාංග, ශක්තිමත් ද්‍රව්‍ය සහ පිළිවෙළට නිමවූ වැඩ (Quality Materials &amp; Standards).
+          </p>
+        </div>
+
+        <div class="rounded-2xl bg-slate-50 border border-slate-200 p-6 card-hover">
+          <div class="w-10 h-10 rounded-lg bg-amber-500/20 text-amber-700 font-extrabold flex items-center justify-center mb-4">03</div>
+          <h3 data-i18n="why3_title" class="font-display text-lg font-bold text-navy-900 mb-2">නම්‍යශීලී භූමි මෙහෙයුම්</h3>
+          <p data-i18n="why3_desc" class="text-slate-600 text-sm leading-relaxed">
+            දිවා/රාත්‍රී වැඩ මුර, තද කාලසටහන් සහ බහු-ස්ථාන ව්‍යාපෘති සම්බන්ධීකරණයේ පළපුරුද්ද (Flexible Site Operations).
+          </p>
+        </div>
+
+        <div class="rounded-2xl bg-slate-50 border border-slate-200 p-6 card-hover">
+          <div class="w-10 h-10 rounded-lg bg-amber-500/20 text-amber-700 font-extrabold flex items-center justify-center mb-4">04</div>
+          <h3 data-i18n="why4_title" class="font-display text-lg font-bold text-navy-900 mb-2">වගකීම් සහිත භාරදීම</h3>
+          <p data-i18n="why4_desc" class="text-slate-600 text-sm leading-relaxed">
+            පැහැදිලි විෂය පථයකට අනුව වැඩ නිම කිරීම, නිසි ලේඛනගත කිරීම සහ විශ්වාසදායක භූමි අධීක්ෂණය (Accountable Project Delivery).
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. CONTACT INFORMATION & INQUIRY / QUOTATION REQUEST FORM -->
+  <section id="contact" class="py-16 sm:py-20 bg-navy-900 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-12">
+        <span data-i18n="cnt_kicker" class="text-xs sm:text-sm font-bold uppercase tracking-widest text-amber-400">සම්බන්ධ කර ගන්න</span>
+        <h2 data-i18n="cnt_title" class="font-display text-2xl sm:text-4xl font-extrabold text-white mt-1.5">සම්බන්ධතා තොරතුරු සහ මිල ගණන් ඉල්ලීම</h2>
+        <p data-i18n="cnt_sub" class="mt-3 text-slate-300 text-sm sm:text-base">
+          ඔබගේ ව්‍යාපෘතිය සඳහා මිල ගණන් (Quotation), Site Survey හෝ තාක්ෂණික උපදෙස් ලබා ගැනීමට පහත විස්තර භාවිත කරන්න හෝ පෝරමය පුරවන්න.
+        </p>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-8 items-start">
+        <!-- Left Contact Details Card -->
+        <div class="lg:col-span-5 rounded-2xl bg-navy-800/90 border border-white/10 p-6 sm:p-8 space-y-6">
+          <div>
+            <div class="text-xs uppercase tracking-wider text-amber-400 font-bold mb-1">Company</div>
+            <div class="text-lg sm:text-xl font-bold text-white">SN Multi-Tech Enterprise (Pvt) Ltd</div>
+          </div>
+
+          <div class="flex items-start gap-4">
+            <div class="w-10 h-10 rounded-xl bg-amber-500/15 text-amber-400 flex items-center justify-center shrink-0 mt-0.5">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+              </svg>
+            </div>
+            <div>
+              <div data-i18n="lbl_address" class="text-xs font-bold uppercase tracking-wider text-slate-400">ලිපිනය (Address)</div>
+              <div data-i18n="val_address" class="text-sm sm:text-base text-slate-100 mt-1 leading-relaxed">
+                නො. 339/10, ෆ්ලවර් රෝඩ්, බොරුපන, රත්මලාන<br />
+                No. 339/10, Flower Road, Borupana, Ratmalana
+              </div>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-4">
+            <div class="w-10 h-10 rounded-xl bg-amber-500/15 text-amber-400 flex items-center justify-center shrink-0 mt-0.5">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+              </svg>
+            </div>
+            <div>
+              <div data-i18n="lbl_phone" class="text-xs font-bold uppercase tracking-wider text-slate-400">දුරකථන අංකය (Phone)</div>
+              <a href="tel:+94767904849" class="text-sm sm:text-base font-semibold text-amber-300 hover:text-amber-200 mt-1 block">
+                +94 76 790 4849 (076-7904849)
+              </a>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-4">
+            <div class="w-10 h-10 rounded-xl bg-amber-500/15 text-amber-400 flex items-center justify-center shrink-0 mt-0.5">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+              </svg>
+            </div>
+            <div>
+              <div data-i18n="lbl_email" class="text-xs font-bold uppercase tracking-wider text-slate-400">ඊමේල් (Email)</div>
+              <a href="mailto:Contractionssn@gmail.com" class="text-sm sm:text-base font-semibold text-amber-300 hover:text-amber-200 mt-1 block break-all">
+                Contractionssn@gmail.com
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Quotation / Inquiry Request Form -->
+        <div class="lg:col-span-7 rounded-2xl bg-white text-slate-900 p-6 sm:p-8 shadow-2xl no-print">
+          <h3 data-i18n="form_title" class="font-display text-xl sm:text-2xl font-bold text-navy-900 mb-1">මිල ගණන් / විමසීම් පෝරමය</h3>
+          <p data-i18n="form_sub" class="text-slate-600 text-sm mb-6">
+            ඔබගේ විස්තර ඇතුළත් කර Submit කළ විට සකස් කළ විමසීම සාරාංශගත වන අතර ඔබට කෙළින්ම Email මඟින් යැවීමට හෝ පිටපත් කර ගැනීමට හැකිය.
+          </p>
+
+          <form id="quoteForm" onsubmit="handleQuoteSubmit(event)" class="space-y-4">
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label for="clientName" data-i18n="f_name" class="block text-xs sm:text-sm font-semibold text-slate-700 mb-1">ඔබගේ නම / ආයතනය *</label>
+                <input id="clientName" type="text" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20 outline-none text-sm" />
+              </div>
+              <div>
+                <label for="clientPhone" data-i18n="f_phone" class="block text-xs sm:text-sm font-semibold text-slate-700 mb-1">දුරකථන අංකය *</label>
+                <input id="clientPhone" type="tel" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20 outline-none text-sm" />
+              </div>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label for="clientEmail" data-i18n="f_email" class="block text-xs sm:text-sm font-semibold text-slate-700 mb-1">ඊමේල් ලිපිනය</label>
+                <input id="clientEmail" type="email" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20 outline-none text-sm" />
+              </div>
+              <div>
+                <label for="serviceType" data-i18n="f_service" class="block text-xs sm:text-sm font-semibold text-slate-700 mb-1">අවශ්‍ය සේවාව *</label>
+                <select id="serviceType" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20 outline-none text-sm bg-white">
+                  <option value="CCTV & Electronic Security">CCTV &amp; Electronic Security Systems</option>
+                  <option value="Structured Network & Fiber Cabling">Structured Network &amp; Fiber Cabling</option>
+                  <option value="Civil & Site Infrastructure">Civil, Trenching, GI Conduit &amp; Pole Erection</option>
+                  <option value="Acoustic, Studio & Interior Works">Acoustic, Studio &amp; Office Interior Works</option>
+                  <option value="Complete Multi-Tech Turnkey">Complete Multi-Tech / Subcontracting</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label for="clientMessage" data-i18n="f_msg" class="block text-xs sm:text-sm font-semibold text-slate-700 mb-1">ව්‍යාපෘති විස්තර / ස්ථානය *</label>
+              <textarea id="clientMessage" rows="4" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20 outline-none text-sm"></textarea>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-3 pt-2">
+              <button type="submit" class="px-6 py-3 rounded-xl bg-navy-900 hover:bg-navy-800 text-white font-bold text-sm transition cursor-pointer">
+                <span data-i18n="f_submit">විමසීම සකසන්න (Prepare Inquiry)</span>
+              </button>
+              <button type="button" onclick="copyInquirySummary()" class="px-4 py-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-semibold text-sm transition cursor-pointer">
+                <span data-i18n="f_copy">විස්තර Copy කරන්න</span>
+              </button>
+            </div>
+          </form>
+
+          <!-- Custom Message Box (No alert()) -->
+          <div id="formFeedback" class="hidden mt-5 p-4 rounded-xl bg-amber-50 border border-amber-300 text-navy-950 text-sm space-y-2">
+            <div id="formFeedbackText" class="font-medium whitespace-pre-line"></div>
+            <div class="pt-1">
+              <a id="mailtoLink" href="#" class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-amber-700 hover:text-amber-800 underline">
+                ✉️ Open Email Client to Contractionssn@gmail.com
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-navy-950 text-slate-400 py-8 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm">
+      <div>
+        <strong class="text-white">SN Multi-Tech Enterprise (Pvt) Ltd</strong> • No. 339/10, Flower Road, Borupana, Ratmalana
+      </div>
+      <div>
+        076-7904849 • Contractionssn@gmail.com
+      </div>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX MODAL VIEWER -->
+  <div
+    id="lightboxModal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="lightboxTitle"
+    class="fixed inset-0 z-50 hidden bg-navy-950/90 backdrop-blur-sm flex items-center justify-center p-4 no-print"
+    onclick="handleBackdropClick(event)"
+  >
+    <div class="modal-animate relative max-w-4xl w-full bg-navy-900 border border-white/15 rounded-2xl overflow-hidden shadow-2xl text-white">
+      <div class="flex items-center justify-between px-5 py-4 border-b border-white/10">
+        <div>
+          <span id="lightboxCategory" class="text-xs font-bold uppercase tracking-wider text-amber-400"></span>
+          <h3 id="lightboxTitle" class="font-display text-lg sm:text-xl font-bold text-white mt-0.5"></h3>
+        </div>
+        <button
+          type="button"
+          onclick="closeLightbox()"
+          aria-label="Close Lightbox"
+          class="p-2 rounded-lg text-slate-300 hover:bg-white/10 hover:text-white transition cursor-pointer"
+        >
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="bg-black flex items-center justify-center max-h-[62vh] overflow-hidden">
+        <img id="lightboxImg" src="" alt="" class="max-h-[62vh] w-auto max-w-full object-contain" />
+      </div>
+
+      <div class="p-5 sm:px-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-navy-900">
+        <p id="lightboxCaption" class="text-sm sm:text-base text-slate-200 leading-relaxed"></p>
+        <div class="flex items-center gap-2 shrink-0 self-end sm:self-auto">
+          <button type="button" onclick="navigateLightbox(-1)" class="px-3.5 py-2 rounded-lg bg-white/10 hover:bg-white/20 text-xs sm:text-sm font-semibold transition cursor-pointer">
+            ← Prev
+          </button>
+          <button type="button" onclick="navigateLightbox(1)" class="px-3.5 py-2 rounded-lg bg-amber-500 hover:bg-amber-400 text-navy-950 text-xs sm:text-sm font-bold transition cursor-pointer">
+            Next →
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- JAVASCRIPT: Bilingual Content, Gallery Filter, Lightbox, Form & Print PDF -->
+  <script>
+    // Current language state: 'si' (default Sinhala) or 'en' (English)
+    let currentLang = 'si';
+    let currentCategory = 'all';
+    let visibleGalleryItems = [];
+    let activeLightboxIndex = -1;
+
+    // Complete Project Gallery Dataset (All uploaded project photos & descriptions)
+    const PROJECT_ITEMS = [
+      {
+        id: 'puhulpola-1',
+        category: 'puhulpola',
+        catLabel: { si: 'පුහුල්පොල ඩෑම්', en: 'Puhulpola Dam' },
+        title: {
+          si: 'පුහුල්පොල වේල්ල — පරිශ්‍ර PTZ කැමරා කණුව',
+          en: 'Puhulpola Dam — Perimeter PTZ Camera Pole'
+        },
+        caption: {
+          si: 'කැමරා කණුව මත Weatherproof junction box සහ PTZ dome කැමරාව ආරක්ෂිතව සවි කිරීම.',
+          en: 'Powder-coated pole mounting with weatherproof junction enclosure and PTZ dome camera.'
+        },
+        img: 'https://lh3.googleusercontent.com/gg/AJWXcNdcBuxkWy3XfDurtvqxjigX-PFTmGqI2qIV687kDTN4aA6v5yY4njanAmljIZPy9FFT-556OfhyP83jehkQ2P8fZgLZ1dFXJYO8MNvGbmg9-vaFd5qmqeOTdhqt3r3SfTecKT96rwc7m3p0Oiq-kJr117S7oQe6xPvDVvil-8zNtwbAbnGGr-MNcXtXc521lvu1M83P-Nj7hxhnaVybA1gh6G9ztEWpeQ1Fyu-6gX1nkeBWczzD1VIZ17NdkQjIzye6Sjx2Es1vcX9c7kP-UTdsbw_FcAS0iQ=s0'
+      },
+      {
+        id: 'puhulpola-2',
+        category: 'puhulpola',
+        catLabel: { si: 'පුහුල්පොල ඩෑම්', en: 'Puhulpola Dam' },
+        title: {
+          si: 'පුහුල්පොල වේල්ල — ඉහළ PTZ කැමරා ස්ථාපනය',
+          en: 'Puhulpola Dam — Elevated PTZ Surveillance'
+        },
+        caption: {
+          si: 'වේල්ල පරිශ්‍රය නිරීක්ෂණය සඳහා PTZ dome කැමරාව සහ Flexible conduit නිමාව.',
+          en: 'Elevated PTZ dome camera assembly with weather-sealed bracket and flexible conduit routing.'
+        },
+        img: 'https://lh3.googleusercontent.com/gg/AJWXcNcZa9JmSuiNG58KOsR3XEJZsOd62_XqDLmpyMtoyKbdeFfmtUjLMoZdrEzgPung4bfmLCPih1SgwcbJpPSQCrpHlc2q01Kqv4xxj4WilVI89luEdUD3beubPQYTTmMAiONkcxwmMMwIMUYl4Kj29rFtiNa8nslJLPVSawEHHiFZ6QucCwpL_Efn7ArwqXWujpnH5RGKBkvOHSUPgtjfmMY5Gt_nakALRCjZygCdkVozbVvpMsYb9g3CfDrHKCA3_ZRgDDnMx2iCH_esOI7dAFaJxf-eUwrdJA=s0'
+      },
+      {
+        id: 'puhulpola-3',
+        category: 'puhulpola',
+        catLabel: { si: 'පුහුල්පොල ඩෑම්', en: 'Puhulpola Dam' },
+        title: {
+          si: 'පුහුල්පොල වේල්ල — කොන්ක්‍රීට් පාදම සහ Bullet කැමරාව',
+          en: 'Puhulpola Dam — Concrete Base & Bullet Camera'
+        },
+        caption: {
+          si: 'කොන්ක්‍රීට් පාදම, භූගත කේබල් කුටීරය (Manhole cover) සහ Directional IP කැමරා කණුව.',
+          en: 'Reinforced concrete pole foundation, ground cable access chamber, and directional IP camera.'
+        },
+        img: 'https://lh3.googleusercontent.com/gg/AJWXcNfrlKXrK56UlWhaObM7zwaHrefLMWR4yWx5bXuixKOdoBACu9SnJU5J6D9oSdmxVRq15pRycBlpKAoJWJiIT-hpJFJCz7fbO3EBSJvdx9ZFPCnCiV8encbeF0Uk0UY0-mflBHaYs2Uzr-kowDQSosoR1kjaCKk6IaoWq2XUWjA5NWwM3hbl7-TrXC18AULWvgAJZ8_rD-GveeqCGjP9BBTrCHfzL1ESLkxWs_F9jo7Xs1-e69cs9JHnZz3jTiiocEG_uvjed7G-vH189Z6EDxas9qQXbZ8oNmY=s0'
+      },
+      {
+        id: 'puhulpola-4',
+        category: 'puhulpola',
+        catLabel: { si: 'පුහුල්පොල ඩෑම්', en: 'Puhulpola Dam' },
+        title: {
+          si: 'පුහුල්පොල වේල්ල — කොන්ක්‍රීට් ව්‍යුහ සවි කිරීම්',
+          en: 'Puhulpola Dam — Elevated Structure Mounting'
+        },
+        caption: {
+          si: 'Anchor-bolt කණු සවි කිරීම සහ ආරක්ෂිත Conduit කේබල් යෙදීම.',
+          en: 'Anchor-bolted short pole assembly with protective conduit routing on elevated dam structure.'
+        },
+        img: 'https://lh3.googleusercontent.com/gg/AJWXcNdTNj9shl_05NgwLiQiE1jcW0UCR5jzU8-RJLrOqIkocElCqryizE_MEbDrL-3r_txoF4vgDyy7i5NluBNZGiUN0kqFBuZalXLkS0zScQuuB0YJrc3QVL5B7Vyg4VQDZPsu_igbYTbBZ8NA4FFv2hn1QOrcYjCwz9-oawb8NVnInFH3_hN0Oiaki5C59g3I0EjnAeSuMJ1pfVypxhUGN7ZXbx5ExqViTLOKe7g9nevzMJ29UetIEJvTwjDZqzhi1dic0mu3TY2fmd-sayfUTMPGQrt4jqgoP_I=s0'
+      },
+      {
+        id: 'puhulpola-5',
+        category: 'puhulpola',
+        catLabel: { si: 'පුහුල්පොල ඩෑම්', en: 'Puhulpola Dam' },
+        title: {
+          si: 'පුහුල්පොල වේල්ල — වේල්ල මුදුන PTZ කැමරාව',
+          en: 'Puhulpola Dam — Dam Crest PTZ Camera'
+        },
+        caption: {
+          si: 'වේල්ල මාර්ගය සහ පරිශ්‍රය ආවරණය වන පරිදි සවි කළ PTZ කැමරා කණුව.',
+          en: 'Long-range PTZ camera installation mounted along the dam bridge railing and roadway.'
+        },
+        img: 'https://lh3.googleusercontent.com/gg/AJWXcNdumoduTNV-_5xd1vlu8fbFQ5tYEk3odCGmG10bGRu0TJ4GM0GztGma_w3WVrJxjpmvj_XwoRSOSnHHwWLrjKfNykDWbFha36gXwl8H5dQeRefHfezdkWgO4tgypoovRsGHW4L-zdpayJmevHa3LYRNNMLiIQEWMQ2VasJO_4u-QXwUnZI08KAe8FG0f31e-TlzDasUyz5opy3WUQ-w1Gm8jmNTH0nMS0JxH5RTzdrR5UkGA0RQpLZJ-U_UXEWwVc5-AlqVka32kZjDh6Bqw1FoxmC1OI7XeoU=s0'
+      },
+      {
+        id: 'dyaraba-1',
+        category: 'dyaraba',
+        catLabel: { si: 'ඩයරබා ඩෑම්', en: 'Dyaraba Dam' },
+        title: {
+          si: 'ඩයරබා වේල්ල — පාලන මැදිරි Equipment Rack',
+          en: 'Dyaraba Dam — Control Room Equipment Rack'
+        },
+        caption: {
+          si: 'PVC trunking සහ Termination box සමඟ පිළිවෙළට සවි කළ Wall-mounted Equipment rack.',
+          en: 'Wall-mounted network/NVR enclosure with structured PVC trunking and termination box.'
+        },
+        img: 'https://lh3.googleusercontent.com/gg/AJWXcNeT96Rt1JKNeVYs-Neu0QeYUmBqZXOAx2o92FEDUE1YpmBzyyZxb5ADHi4y5p9tjWPSEDJ4Pu5SD7uYGwJmitTdUTlJ9SCekPzvkR6TQ-693dK97W3KQjdiWD0bkoVh0IIZ7NXtuwg1uvVpGrtzXHZ2lsxyoRV-ZB83ZPyGkYaltMLBpCrNs4LWpboG3-EW9TnGytYlQm-FPRpXg-ELqY_blSGyCN4cSF25tn90hZjivgFQeRnF2BgrpR5pDhh2-j3MxFi7OpZik_7hse0CCEDmNEi6HFdtXdk=s0'
+      },
+      {
+        id: 'dyaraba-2',
+        category: 'dyaraba',
+        catLabel: { si: 'ඩයරබා ඩෑම්', en: 'Dyaraba Dam' },
+        title: {
+          si: 'ඩයරබා වේල්ල — ජලාශ පරිශ්‍ර PTZ කැමරාව',
+          en: 'Dyaraba Dam — Reservoir PTZ Surveillance'
+        },
+        caption: {
+          si: 'ජලාශය සහ වේල්ල පරිශ්‍රය ආවරණය වන පරිදි Base-plate මඟින් සවි කළ PTZ කැමරා කණුව.',
+          en: 'Anchor-bolted pole and outdoor PTZ surveillance overlooking the dam intake and reservoir.'
+        },
+        img: 'https://lh3.googleusercontent.com/gg/AJWXcNesoKGSdTYtR6DKNlLJ15x2_O5DTO6vzYkootCP9mShM6yaZxRoRwyPhHnZDFFMWlKVYCRfOfmNKk9jhhA_FOHriDqL9JF4XPfe3lTatUVz1wx-t2ZbROPpWAwl-2JW3FSxxHBReC9ccB9jAhzf0NJe66AbqaMy4IQGR911gHyysQitl0lwyoFRSHnGBGbHBUBg5Tq5WxMmwijtqdytYs72w3N9ZekEuGrGiPeuapPsUBZxu7xB5VJXw-uzPDsUhES29xrP8tALBnkjUnpNk38y4Qg7iI4mDv8=s0'
+      },
+      {
+        id: 'dyaraba-3',
+        category: 'dyaraba',
+        catLabel: { si: 'ඩයරබා ඩෑම්', en: 'Dyaraba Dam' },
+        title: {
+          si: 'ඩයරබා වේල්ල — වේල්ල මාර්ග PTZ කැමරාව',
+          en: 'Dyaraba Dam — Dam Crest Road PTZ Camera'
+        },
+        caption: {
+          si: 'වේල්ල මුදුනේ මාර්ගය සහ ආරක්ෂිත වැට අසල ස්ථාපිත PTZ dome කැමරාව.',
+          en: 'Dam roadway and parapet PTZ dome camera installation with sealed conduit protection.'
+        },
+        img: 'https://lh3.googleusercontent.com/gg/AJWXcNdFPu6MowS1gqcLrwP6YyoSxzIsoEfvBSSVfucFjd7VV9nscWg8XQj2M3OAHEMKDqjPPSM8lqTbeVl5gTQPE6BgjwxkQ8XHFQ9QZeANs3Zw616LwWvLOMwSTHcucK1HfcZJ_Dwx5x_4hwxsHxSI4jszXgjjt0ypBPpk0614mSupSNza7f46BAi_MV-MdsfnkJ1C-S62PAVsy0oLgNIhmVH2GBmBUnt6h_XGWPK1z7fGg95BS3XQDIUPUDh5q1N7_uUtsfPu9dxsgvt7GSB4XLUhmvTwZleA-Q=s0'
+      },
+      {
+        id: 'dyaraba-4',
+        category: 'dyaraba',
+        catLabel: { si: 'ඩයරබා ඩෑම්', en: 'Dyaraba Dam' },
+        title: {
+          si: 'ඩයරබා වේල්ල — Bullet කැමරාව සහ Floodlight',
+          en: 'Dyaraba Dam — Bullet Camera & Floodlight Pole'
+        },
+        caption: {
+          si: 'කොන්ක්‍රීට් ව්‍යුහය මත Bullet IP කැමරාව, Floodlight සහ ආරක්ෂිත Conduit මාර්ගය.',
+          en: 'Directional IP bullet camera and floodlight pole assembly on concrete dam structure.'
+        },
+        img: 'https://lh3.googleusercontent.com/gg/AJWXcNc8TfHLbvMEOtt6aX1EErlJOPsv4AYDnV2yibbQZuxmI3RS2EerGL0CF530R4zWmzjYfmMaxU64jdgSeKXQLPRd5WUY437lxcfGeqlAJ7Ij4Brqqn0oTGj90pPEcolsLm-l-fx7sFRLdn4ifcPgqJPiFWi0SWRehnPCJk0wP8IUsqdg97swjcT28mQL80UmM_gjvaYCkkClSJJ3Oxaqy48bcdrpd7_yOM4FluVa7tE06UIne1G3OhgEWlIlNFtJoZKsHPlY3ZoX1dbBRwvO6ebzhWCovOTH8n0=s0'
+      },
+      {
+        id: 'interior-1',
+        category: 'interior',
+        catLabel: { si: 'ඉන්ටීරිය ප්‍රොජෙක්ට්', en: 'Interior Project' },
+        title: {
+          si: 'වාණිජ කාර්යාල අභ්‍යන්තර නිමාව — Workstations',
+          en: 'Commercial Office Interior — Workstations & Lighting'
+        },
+        caption: {
+          si: 'Frosted glass dividers, Pendant lighting, Carpet flooring සහ නවීන වැඩ මේස සහිත කාර්යාල පරිශ්‍රය.',
+          en: 'Modern open-office fit-out with multi-seat workstations, frosted glass dividers, and pendant lighting.'
+        },
+        img: 'https://lh3.googleusercontent.com/gg/AJWXcNfe1-oHDb_Y2jsUtx40GFWSOV1tWUGe9_92GylOLdi9bEX5Gm343XSbYa4B62W-iCo5G55NDQPs7OnapTqpdh1Qvl_kTE5U4CfLPFbLj5oQFTsg_HTv5tWPw4GHBserar1jkC8wFnOOmJ8ZKFTNVg5dXVG0VZ6FPM5x_s6TwY5WIXN9lCVKbgJd2yHHFj7fRF033QTDtF00SwJWovebKci4QphjMpdhPIVMdpq1RGIitPt4ZPlgzyN0JzDyg0xCxCohdMl9dfjwvVcwvvUPe2QlfxrOgtc4aQ=s0'
+      },
+      {
+        id: 'interior-2',
+        category: 'interior',
+        catLabel: { si: 'ඉන්ටීරිය ප්‍රොජෙක්ට්', en: 'Interior Project' },
+        title: {
+          si: 'කාර්යාල පරිශ්‍රය සහ Door Access Control පද්ධතිය',
+          en: 'Office Interior & Access Control Integration'
+        },
+        caption: {
+          si: 'Carpet flooring, Window blinds, Executive seating සහ බිත්තියට සවි කළ Door access control පද්ධතිය.',
+          en: 'Carpeted office aisle, executive seating, window blinds, and wall-mounted door access control reader.'
+        },
+        img: 'https://lh3.googleusercontent.com/gg/AJWXcNe8g1xJcmq-A7ccXDNsuhX-One6fk8v-h_ioyuiZEHsksxrryRBt3FwtxlOu09B9TARDVOiokZIMCz4k4tAbCZY0yPzRc_bD-9zm6FdIsgVMG2V5NEQ0dL8XZS1wt7-zHHVTrYovbr6K1mIz_nPFwlfpFt1kGOAFPpjTDQWtypN0XiYsKCozO5lUqekv0tqNLe9XBXVQTRUwnkwChBoGJqb9QgboaOIZZxsxwgzsGOWS8-Ydp5EFUiTT0YixLXaCtechwWaTKK0Yqg3Jd7ORYIQr-o67q-79Q=s0'
+      },
+      {
+        id: 'interior-3',
+        category: 'interior',
+        catLabel: { si: 'ඉන්ටීරිය ප්‍රොජෙක්ට්', en: 'Interior Project' },
+        title: {
+          si: 'Custom Workstation වැඩ මේස නිෂ්පාදනය',
+          en: 'Custom Workstation Fabrication'
+        },
+        caption: {
+          si: 'ශක්තිමත් Powder-coated steel රාමු සහ Wood desktop මඟින් නිම කළ Custom වැඩ මේස.',
+          en: 'Heavy-duty powder-coated steel frame and laminated wood desktop fabricated by SN Enterprises.'
+        },
+        img: 'https://lh3.googleusercontent.com/gg/AJWXcNdvzyXOgG47uO0uBb_6qiC4B8KOfFFjU6fL-NAWUWGx48Tg4pJ6kFf9S5zuuwp5F1OlzoP0XmgWzj1mBJrrGUBLaIX-OxLBaxKSz9BHCLkyV626KkOxftY1HkJEMui_-pjQv5c_jPjfn_u2-VsVUUQOpsCPtWzPAiQfOZ2KIuNqxEfthlIZ1sEPV9c6plTz9KLq0sLT6IDwV1E0teH3aKdgT7Vpo6TOZaVEZ7Qmj6ND_8-aiLQzpVab-61g_t7aqoSlsC6GIUNEl8fBGYnRdCaP1k6mjBWh1_k=s0'
+      },
+      {
+        id: 'network-1',
+        category: 'network',
+        catLabel: { si: 'Network & CCTV', en: 'Network & CCTV' },
+        title: {
+          si: 'Network Rack — ඉදිරිපස Patch Panel සහ Switch සැකසුම',
+          en: 'Network Rack — Front Patching & Switch Setup'
+        },
+        caption: {
+          si: 'Patch panels, Switches, Cable managers සහ Power distribution පිළිවෙළට සැකසූ Network rack.',
+          en: 'Structured patch panels, switches, cable managers, and power distribution in rack cabinet.'
+        },
+        img: 'https://lh3.googleusercontent.com/gg/AJWXcNeiJ_36gZ6f21IIAac123vLp0kKZ6P1kvi8kPQFe17UEArmt8JKI_GUkoGeflq6X4Eec43tNf20DRIpj3FUDygamY_Fb6HUCWAId9Y5qW546gDPYvDAqCrJSoDqwHTuGL1YYBcGcHeayLjbCpC76ijrGKpX44eqgcC9M1G8k-J7g5eGQRII9amnkgBgU6ZpxoVE_WxuwX0DqonyLWCaSypbZUo7ha1LMnoJDxi3CaU_fxFGVcnagSQvBwMUpAL760ZDFqRoVnaI_zfX0Vz5YRaBcr4a2zvKK4s=s0'
+      },
+      {
+        id: 'network-2',
+        category: 'network',
+        catLabel: { si: 'Network & CCTV', en: 'Network & CCTV' },
+        title: {
+          si: 'Network Rack — ඇතුළත කේබල් සැකසීම (Cable Dressing)',
+          en: 'Network Rack — Rear Cable Bundling & Routing'
+        },
+        caption: {
+          si: 'Rack cabinet තුළ ජාල කේබල් ඉතා පිළිවෙළට බැඳ මාර්ගගත කිරීම.',
+          en: 'Neatly bundled and routed horizontal/vertical network cabling inside server rack.'
+        },
+        img: 'https://lh3.googleusercontent.com/gg/AJWXcNeb2gnM2tOM-KDQmALE6W--QF4eTnZk4AsQUAP9hHEyfMfJ2gReHowGfIeIxBf-33iOVL8kIsxxqEJYklozg1jJD4g-0YHw9hN1oMucPXamv-DCVnoxDtcvAG4OR2eD1bUZW7GI_tOXQLeRPhWMt8h0lx2-GNBVATrMGCWLp7jhS_luOQ0i2SG1w__uqkVGt5i9vKaRVcCOjcevhBAvB4pBehjtmV5tAis2QiGOmniJDI5GaoDH5u6Ouz8tGWTLEdsxijdwtSy5W_-U3V_LbsU3zeKh07K_Eog=s0'
+      },
+      {
+        id: 'network-3',
+        category: 'network',
+        catLabel: { si: 'Network & CCTV', en: 'Network & CCTV' },
+        title: {
+          si: 'Structured Cable Harness — Patch Panel Termination',
+          en: 'Structured Cable Harness & Termination'
+        },
+        caption: {
+          si: 'Patch panel වෙත කේබල් ඉතා පිළිවෙළට සම්බන්ධ කර සැකසීම.',
+          en: 'Precision-dressed multi-cable runs secured to patch panel termination points.'
+        },
+        img: 'https://lh3.googleusercontent.com/gg/AJWXcNf5I34KtmASFS6mVDrZsQnlhGYjH2rFvXwezm84_2KN4touLV8Shg2ClND48XB5LXMmmmHlADq14nXL8PMrNAhCHAMaJSv6N5S5oGFCbUmeCUJM8OvrcYkUy3hLX4qje_bXdBphY7H0CEJbjSrt8r0KKoeCHerxNfBt-N5hlO0KcynZKKWX7h2zD0Mi1ABvq38VUr_7um7Rlsr25EIOEoCLE8m8IhQS72AbBY-GRJ4rqOIEQh6x7I81t1AEaabLARE1WgJHrb2KjGr0UHiSi4vmaO6EG8OBjyw=s0'
+      },
+      {
+        id: 'network-4',
+        category: 'network',
+        catLabel: { si: 'Network & CCTV', en: 'Network & CCTV' },
+        title: {
+          si: 'පිළිවෙළට සැකසූ Rack Cable Dressing',
+          en: 'Precision Rack Cable Dressing'
+        },
+        caption: {
+          si: 'Patch panel දක්වා කේබල් එකම මට්ටමකට පිළිවෙළට සැකසීම.',
+          en: 'Uniformly routed and tied structured cabling across rack trays to patch panels.'
+        },
+        img: 'https://lh3.googleusercontent.com/gg/AJWXcNd3B_JqQFzqdbZ70kWVMNsx-YoiqVMPf8TqvX18a7selOm63OgvuB9EgLxXIVxdq9_yK2zYow8VDzEFDMY6ofiPGkC67cMS2-volfoia-F2Pnh-YeHZRn2o9uAMaYFrEk0d87f76jD7ZaF62gvvLBCheVsvlcDYtdMksqlDoKntO3FKYQWyO4L12aDCsW-ejYMz2S5oYgm-uFdN1c1JbRG7CaIwvUJ3aB6E9AlH0p6rhnZBf_96q7ax0pS4NSebZNeqBg7clIIAw4IbdfF_4MurJwRSTHSSiQ=s0'
+      },
+      {
+        id: 'network-5',
+        category: 'network',
+        catLabel: { si: 'Network & CCTV', en: 'Network & CCTV' },
+        title: {
+          si: 'Multi-Screen CCTV නිරීක්ෂණ තිර පද්ධතිය',
+          en: 'Multi-Display CCTV Control Room Wall'
+        },
+        caption: {
+          si: 'පරිශ්‍රයේ විවිධ කොටස් නිරීක්ෂණය සඳහා සැකසූ බහු-තිර CCTV පද්ධතිය.',
+          en: 'Multi-screen surveillance monitoring setup covering parking, corridors, and facility zones.'
+        },
+        img: 'https://lh3.googleusercontent.com/gg/AJWXcNcDdfi5WWaAMD7e6YaON4x3DHg5owC8esE6jA55NgfeSQubg3kP8JCUgcj86L9xjBwbmn_RGGrmpZh_0uZ9dwTC0XJBQifP3PJE0H-em-CWtWmnqo7LULlwht3BIhhO96VXLrgjwaTtoZMtZLCBBV9uu-g-XrELLznI1xRhFGm0PwrZQ5bY_A9wJtLHt6xCc1nktnQQxvdxDpIQNQLZGUHm4-bTcTZZ0ccHLKQjd7JwA4QT8Rruq-0FmcRz0kxSwMeUyEpenEEySW_S-bWejHziFoG2kHC2SW0=s0'
+      },
+      {
+        id: 'ecopower-1',
+        category: 'ecopower',
+        catLabel: { si: 'Eco Power Hydropower', en: 'Eco Power Hydropower' },
+        title: {
+          si: 'Eco Power — ජල විදුලි බලාගාර පිටත Conduit සහ කැමරාව',
+          en: 'Eco Power — Powerhouse Exterior Conduit & Camera'
+        },
+        caption: {
+          si: 'ජල විදුලි බලාගාර ගොඩනැඟිල්ලේ බිත්ති මත පිළිවෙළට සවි කළ Conduit කේබල් මාර්ගය සහ කැමරා.',
+          en: 'Clamped external conduit routing and wall-mounted surveillance across hydropower building.'
+        },
+        img: 'https://lh3.googleusercontent.com/gg/AJWXcNfXePF0wv9wF0A4Upc4oxI_DPkA4hfkQsAPLZee6IDJ-kEptPxsU3snJXVmzpJBSjqEzCrS70LdP8oVE2H7njy1cvarWz7-ax7g7MivXxHKHBRA-pDoPR4rhD-YfAtYWIZuNR0c5YIgFhQSeZg_-SIcDvfBukkri1AlZDsTat44q-LvTsb49J2kCOF7419nFAs-2lYMf2b-kjn6heGLanW-xNYTlIfmrX0mTMdvKcpyw5ea_oJ4TYe_N5SMXjqdYSxqhxtENZ8oj7_bTm2l0BKuSqV9YUwkouo=s0'
+      },
+      {
+        id: 'ecopower-2',
+        category: 'ecopower',
+        catLabel: { si: 'Eco Power Hydropower', en: 'Eco Power Hydropower' },
+        title: {
+          si: 'Eco Power — පිවිසුම ඉහළ Conduit සහ IP Bullet කැමරාව',
+          en: 'Eco Power — Gable Wall Conduit & Bullet Camera'
+        },
+        caption: {
+          si: 'පිවිසුම් දොරටුව ඉහළින් Junction box සහ IP Bullet කැමරාව ස්ථාපනය.',
+          en: 'High-level exterior conduit run with junction box and IP bullet camera above entry.'
+        },
+        img: 'https://lh3.googleusercontent.com/gg/AJWXcNe-DWlrlBEPKnXN_1IO8zKxDSJF8nEcDmEb2-G9O2ix0O-TM-FXjMKzQip7zPkqZ4XXHxVYwbFI8PVMj2L-sWmLDf-ncy88VLn-95dEn-bTpMFt-zNI9coaoVPEexDhZ_owdMfIpfYLiP9IFFZJ0U9XmVZCvlAXetpPP6Cvnd6nsepsnYLMp1ASqlOREAHlkinH9-9b2ORzbSfzSRAO3aKZ9mQ3pkgSpiF28UYoIbuEFixFO4daFxSzV5JRQ6kskqwGj0_eAejBSFtQoOVGO0Ew8vr5TtnEmF8=s0'
+      },
+      {
+        id: 'ecopower-3',
+        category: 'ecopower',
+        catLabel: { si: 'Eco Power Hydropower', en: 'Eco Power Hydropower' },
+        title: {
+          si: 'Eco Power — බලාගාර කොන් Conduit සහ Bullet කැමරාව',
+          en: 'Eco Power — Corner Conduit Routing & Camera'
+        },
+        caption: {
+          si: 'බිත්ති කොන් ඔස්සේ Conduit මාර්ගගත කිරීම සහ Bullet කැමරා සවි කිරීම.',
+          en: 'Neat corner conduit transition and weather-protected bullet camera near access doors.'
+        },
+        img: 'https://lh3.googleusercontent.com/gg/AJWXcNfgzMJ6M9BCDOppwmL6giYwfVyVf6c3mWAelBTVULatm7l9_qAJkZkwk06vyBUtggiwV2VjnxjYgnk2yUIqagEZpL-8WAgVLxH3UvNcPyEkQYradntaf9jGwa_NXO13Xe2LI3D3l4DNV6YFN1dVW5fQv9mcrU3XMY2FyKSiXx38-1YrwjZehrkHtSjLnv4ZOaVIISfgaHCmtXnfUED-6jCtMRDG8w-nXjZDx7kE7H14CQEANjrmtqaqOPn5QdO7kupksFHsel3LlVcMJsk5uhUl65zJQcfDoG8=s0'
+      },
+      {
+        id: 'ecopower-4',
+        category: 'ecopower',
+        catLabel: { si: 'Eco Power Hydropower', en: 'Eco Power Hydropower' },
+        title: {
+          si: 'Eco Power — පාදමේ Conduit සහ රඳවන බිත්තිය',
+          en: 'Eco Power — Base Conduit & Retaining Wall'
+        },
+        caption: {
+          si: 'කොන්ක්‍රීට් පාදම සහ Gabion බිත්තිය අසල ශක්තිමත් Conduit සවි කිරීම්.',
+          en: 'Heavy-duty clamped conduit run along concrete plinth and gabion retaining structure.'
+        },
+        img: 'https://lh3.googleusercontent.com/gg/AJWXcNcNSUiXD-y0UMvJYUImC8xLLAe2DsfLIWzKiwzGugJJwVkd_780qHcSNFDukp5-rPJt7FxYCkPxTAVIp66nqsr2Ne1OrN4ifLBXm5csfcaoOiNNmlmsC40pyUvhEfCN8hgg1cEbj5qMgomJWK4NOjdd0ieM9oe5S2b0BkzpczX0jCNKyVqsvNCfUu1QRfQh8EQeCxwoWf-tkynDsBNJug4FbShfrDb5vwTiP-GbaaGQC4d-MMocQ6tsrd1K70SmMOq5s_W_TuVwQufCD_9m7lGAj8A_7Qe-hOg=s0'
+      },
+      {
+        id: 'ecopower-5',
+        category: 'ecopower',
+        catLabel: { si: 'Eco Power Hydropower', en: 'Eco Power Hydropower' },
+        title: {
+          si: 'Eco Power — බලාගාර බිත්ති Conduit සහ Bullet කැමරාව',
+          en: 'Eco Power — Exterior Conduit & Bullet Camera'
+        },
+        caption: {
+          si: 'පිවිසුම් දොරටුව අසල Conduit මාර්ගය සහ Bullet IP කැමරාව.',
+          en: 'External conduit run and directional IP camera mounted near powerhouse entrance.'
+        },
+        img: 'https://lh3.googleusercontent.com/gg/AJWXcNeB3MYukZwB2KhA1aqNj6Purvj7H3GeP9_DStaat47MNphERDTmxqauDHiEWAU6NicRYqF1o2g9hMfwwD9x-irVwtQpfu0glxpWN04oEAPlcIR-M2tQ_G5z8q9ubFsHKbLw249jSUKkFUytmQNOZ-eNilywQqBmSYqARqUUAtdScTlcVx30hSRTPzzTZBFM2EsNjzojwqFgizoFC1K5e58LNfpp87zfj6wVRBsIaOFzm0vBbiyp5UeGfV3Vpf5WmzrTEdqLm3etf-g5QoOJobRnDU9uY3Txqg=s0'
+      },
+      {
+        id: 'ecopower-6',
+        category: 'ecopower',
+        catLabel: { si: 'Eco Power Hydropower', en: 'Eco Power Hydropower' },
+        title: {
+          si: 'Eco Power — Turbine ශාලා CCTV නිරීක්ෂණය',
+          en: 'Eco Power — Turbine Hall CCTV Monitoring'
+        },
+        caption: {
+          si: 'Turbine සහ Generator යන්ත්‍රෝපකරණ සජීවීව නිරීක්ෂණය කෙරෙන CCTV දසුන.',
+          en: 'Live CCTV monitoring of turbine and generator equipment inside powerhouse hall.'
+        },
+        img: 'https://lh3.googleusercontent.com/gg/AJWXcNfg56SdpQOLJ30W7ELoh3tVM-f--Pcd_2c945dWw2fzZ4V4JVY51L3pLVwpKYBazrLlX7-gwc1IVY2f2gWUcwcqDfMvrYusHHTFXp2xo8I1oc-V8gAik-X1gLhFnJeoM48nBbpNCBEct-pyAMdVntZIrQ_gcnC6IPZDpGMCwbKlVuOvlTNLLFtyNzDM8GHq34x9NaL9JGl5x1HzxhGTkjkfY6ubtAcWn_NMFjKNEwxaDdQVR8_-gBXIeRjjkiAG3-mXosQJUT7SbY_1HAre801EjVWPvlvaUB4=s0'
+      },
+      {
+        id: 'ecopower-7',
+        category: 'ecopower',
+        catLabel: { si: 'Eco Power Hydropower', en: 'Eco Power Hydropower' },
+        title: {
+          si: 'Eco Power — බලාගාර පිටත Conduit කේබල් මාර්ගය',
+          en: 'Eco Power — Powerhouse Wall Conduit Line'
+        },
+        caption: {
+          si: 'බලාගාර බිත්තිය දිගේ පිළිවෙළට සවි කළ Conduit කේබල් මාර්ගය.',
+          en: 'Neat clamped conduit runs along exterior powerhouse wall beneath roof eaves.'
+        },
+        img: 'https://lh3.googleusercontent.com/gg/AJWXcNeEYg2dWAtP-gm3uFfo-5imks7rabrOgM61exaodLXgaaqNkDwPzfMf4z99gFnTVWgS4QVNFh_pqzUfBjBEbOKg2GXDVP0YLY9-CJ7E8hayG9Yl-MjXlCQ3uGKPMTzgpU11EAT_PjNpEA9exNMFzhGWJjZfzHj6tFm20r4qa8KE8u6BVP8vcvzKxg-E9mqrJvW8gQ1OtmhX9DTK1wEYlCcb-1wDXG65VzjmrdwIzmjvIxpGv4Bb2_U9ixquCFG2xBsm4yb3Qgk-W47MEASdSc_OInAz0dn8Hm0=s0'
+      },
+      {
+        id: 'ecopower-8',
+        category: 'ecopower',
+        catLabel: { si: 'Eco Power Hydropower', en: 'Eco Power Hydropower' },
+        title: {
+          si: 'Eco Power — බලාගාර බිත්ති Conduit සවි කිරීම',
+          en: 'Eco Power — Hydropower Facade Conduit'
+        },
+        caption: {
+          si: 'බලාගාර ගොඩනැඟිල්ලේ බිත්ති මත Conduit කේබල් සවි කිරීම.',
+          en: 'Horizontal and vertical conduit routing across hydropower station walls.'
+        },
+        img: 'https://lh3.googleusercontent.com/gg/AJWXcNfqQHJZv2RWzWYjQM5W2kx4k5nRWMcClSgYpM_EW85T9m4nUVXK-eE4uzCG0m0HZ3SMWAFQmodqw3BNubFTTGkBLr3Hj_9vl72rl6RuVCvl4dT3ZgIlz1RSWbCR7ciSYQqUBO1l6o02sWBHjzMlGnivH9Vzrw8ksboOXFssOqczbBGnrAEYEwQVNCHngRwNCMJ46JEn5z6iIHUcW3tmpL70h9o5md0FXVkop41adbLM-XgIlrFfW0976npbFXIHtgG4z5ncGDLmU-BwQHOAg0cEZi31FK8RTA=s0'
+      },
+      {
+        id: 'ecopower-9',
+        category: 'ecopower',
+        catLabel: { si: 'Eco Power Hydropower', en: 'Eco Power Hydropower' },
+        title: {
+          si: 'Eco Power — Generator ශාලා CCTV දසුන',
+          en: 'Eco Power — Generator Hall Surveillance'
+        },
+        caption: {
+          si: 'Hydro turbine, Generator ඒකක සහ Crane පරිශ්‍රය ආවරණය වන පුළුල් දසුන.',
+          en: 'Wide-angle coverage of hydro turbine, generator units, and overhead crane bay.'
+        },
+        img: 'https://lh3.googleusercontent.com/gg/AJWXcNdaeTTKAszSbv5aa8G0kqhYH7OuAeVzQfbpLNVVuyxi3NwYQc_kIOcReQWGFvJgFgHONdisd3nLo49uYPjVPArpDpQYDsy2yH4lIQYEIxe2lyAFSEMV1J9O1sSET_kl4pI9qaxhdc7hpv9kXNgixqOiixpwJRuAIhYMdtveZcZwlwLJ-iA9Q7uIbj0srBLkSpIvfEYdCBxsV6-pAnI-98y9ycVMRlRfvKXnGEFLlfr_wQJmyiQ9EYpNa_5XgYdAvd1w5PeWSo1mNtPBbI6yrlGMiWtxn6vx8Sc=s0'
+      }
+    ];
+
+    // Bilingual dictionary for UI strings
+    const I18N = {
+      si: {
+        nav_about: 'අප ගැන',
+        nav_services: 'සේවාවන්',
+        nav_experience: 'පළපුරුද්ද',
+        nav_gallery: 'ව්‍යාපෘති ගැලරිය',
+        nav_why: 'ඇයි අපි',
+        nav_contact: 'සම්බන්ධ වන්න',
+        btn_pdf: 'PDF සුරකින්න',
+        hero_badge: 'විශ්වාසනීය තාක්ෂණික සහ යටිතල පහසුකම් කොන්ත්‍රාත්කරු',
+        hero_tagline: 'ඒකාබද්ධ ELV, ආරක්ෂක පද්ධති, ජාල කේබල්කරණ, සිවිල් යටිතල පහසුකම් සහ විශේෂිත ඉදිකිරීම්',
+        hero_desc: 'ජල විදුලි බලාගාර, වේලි පරිශ්‍ර, බැංකු ශාඛා, රාජ්‍ය ආයතන සහ වාණිජ කාර්යාල සඳහා ඉහළ තාක්ෂණික ගුණාත්මකභාවයෙන්, ආරක්ෂාවෙන් සහ නියමිත කාලසටහනට අනුව සම්පූර්ණ ව්‍යාපෘති ක්‍රියාත්මක කරනු ලැබේ.',
+        hero_cta_quote: 'මිල ගණන් ඉල්ලන්න (Request Quote)',
+        hero_cta_gallery: 'ව්‍යාපෘති ගැලරිය බලන්න',
+        hero_cta_services: 'සේවාවන්',
+        hero_card_title: 'ක්ෂේත්‍ර සාරාංශය',
+        stat_branches: 'බැංකු ශාඛා Alarm පද්ධති',
+        stat_ops: 'දිවා / රාත්‍රී භූමි මෙහෙයුම්',
+        stat_cabling: 'STP, UTP & Fiber Cabling',
+        stat_full: 'සම්පූර්ණ ව්‍යාපෘති භාරදීම',
+        about_kicker: 'සමාගම් හැඳින්වීම',
+        about_title: 'අප ගැන (About Us)',
+        about_p1: '<strong>SN Multi-Tech Enterprise (Pvt) Ltd</strong> යනු වාණිජ, ආයතනික සහ විශේෂිත ක්ෂේත්‍ර සඳහා විශ්වාසදායක, ප්‍රමිතියෙන් යුතු සහ පිරිවැය-ඵලදායී තාක්ෂණික කොන්ත්‍රාත් සහ යටිතල පහසුකම් සේවා සපයන ආයතනයකි. ඉලෙක්ට්‍රොනික ආරක්ෂක පද්ධති සහ ජාල කේබල්කරණයේ සිට සිවිල් භූමි කටයුතු සහ විශේෂිත ශබ්ද පාලන (Acoustic) හෝ ස්ටුඩියෝ ඉදිකිරීම් දක්වා, තාක්ෂණික ගුණාත්මකභාවය, ආරක්ෂාව සහ නියමිත කාලසටහන් පිළිපදිමින් අපි ව්‍යාපෘති සිදු කරමු.',
+        vision_title: 'දැක්ම (Vision)',
+        vision_desc: 'ඉංජිනේරු විශ්වාසනීයත්වය, වැඩ නිමාවේ ගුණාත්මකභාවය සහ නියමිත වේලාවට ව්‍යාපෘති භාරදීම වෙනුවෙන් ප්‍රචලිත, විශ්වාසවන්ත තාක්ෂණික කොන්ත්‍රාත් හවුල්කරුවකු වීම.',
+        mission_title: 'මෙහෙවර (Mission)',
+        mission_desc: 'සේවාදායකයන්ගේ මෙහෙයුම් අඛණ්ඩතාව සහ වර්ධනය ශක්තිමත් කරන ප්‍රායෝගික, කල් පවතින සහ ප්‍රමිතීන්ට අනුකූල ආරක්ෂක, කේබල්කරණ, සිවිල් සහ විශේෂිත ඉදිකිරීම් විසඳුම් ලබා දීම.',
+        services_kicker: 'අපගේ සේවාවන්',
+        services_title: 'ප්‍රධාන සේවා (Core Services)',
+        services_sub: 'සැලසුම් කිරීමේ සිට සවි කිරීම සහ පරීක්ෂා කිරීම දක්වා සම්පූර්ණ තාක්ෂණික විසඳුම්.',
+        srv1_title: 'CCTV සහ ඉලෙක්ට්‍රොනික ආරක්ෂක පද්ධති',
+        srv1_desc: 'IP සහ Analog CCTV කැමරා පද්ධති (PTZ සහ Bullet ඇතුළුව), Two-way audio කැමරා සහ ආයතනික ආරක්ෂක අනතුරු ඇඟවීමේ (Alarm) පද්ධති සවි කිරීම සහ ඒකාබද්ධ කිරීම.',
+        srv2_title: 'ජාල සහ ෆයිබර් කේබල්කරණ (Structured Cabling)',
+        srv2_desc: 'Cat 6 U/UTP සහ Cat 6A STP කේබල් ඇදීම, ෆයිබර් ඔප්ටික් (Fiber Optic) කේබල් එළීම සහ Termination, මෙන්ම බහු-මහල් Equipment racks ස්ථානගත කිරීම සහ පිළිවෙළට සැකසීම.',
+        srv3_title: 'සිවිල් සහ භූමි යටිතල පහසුකම්',
+        srv3_desc: 'Trenching සහ රාත්‍රී මුර Micro-trenching කටයුතු, Galvanized Iron (GI) conduit සහ Overhead piping, ශක්තිමත් කොන්ක්‍රීට් පාදම් (Concrete bases) සැකසීම සහ කණු (Pole erection) සිටුවීම.',
+        srv4_title: 'Acoustic, Studio සහ විශේෂිත අභ්‍යන්තර ඉදිකිරීම්',
+        srv4_desc: 'Acoustic නිමාව සහ Podcast studio ඉදිකිරීම්, Seamless cyclorama බිත්ති, වාණිජ සිවිලිම් සවි කිරීම් මෙන්ම Custom workstations, Glass partitions සහ Access control සහිත කාර්යාල අභ්‍යන්තර නිමාව.',
+        exp_kicker: 'ව්‍යාපෘති පළපුරුද්ද',
+        exp_title: 'ප්‍රධාන ව්‍යාපෘති පළපුරුද්ද සහ ක්ෂේත්‍ර නිපුණතාව',
+        exp_sub: 'සෘජු සේවාදායක ව්‍යාපෘති සහ ආයතනික උප-කොන්ත්‍රාත් (Subcontracting) හවුල්කාරිත්වයන් හරහා පහත ක්ෂේත්‍රයන්හි අප විසින් සාර්ථකව ව්‍යාපෘති ක්‍රියාත්මක කර ඇත:',
+        sec1_title: 'බැංකු, මූල්‍ය ආයතන සහ දීපව්‍යාප්ත ශාඛා',
+        sec1_desc: 'දිවයින පුරා ශාඛා 40කට අධික සංඛ්‍යාවක ආරක්ෂක අනතුරු ඇඟවීමේ (Alarm) පද්ධති සවි කිරීම සහ ප්‍රාදේශීය හා නාගරික ශාඛාවල CCTV පද්ධති පුළුල් කිරීමේ ව්‍යාපෘති.',
+        sec1_tag: 'Alarm Rollouts & Branch CCTV',
+        sec2_badge: 'රාජ්‍ය හා පොදු ආයතන',
+        sec2_title: 'රාජ්‍ය ආයතන, පොදු ස්ථාන සහ කෞතුකාගාර',
+        sec2_desc: 'පොදු ආයතන, කෞතුකාගාර සංකීර්ණ සහ ආයතනික පරිශ්‍රයන් සඳහා ජාල කේබල්කරණය, බහු-මහල් Equipment rack ස්ථාපනය, IP කැමරා ජාල සහ එළිමහන් ආරක්ෂක කණු (Pole) පද්ධති සැකසීම.',
+        sec2_tag: 'Structured Cabling, Racks & Security Poles',
+        sec3_badge: 'වාණිජ හා කාර්මික',
+        sec3_title: 'වාණිජ, මෝටර් රථ සහ කාර්මික පරිශ්‍ර',
+        sec3_desc: 'සංකීර්ණ ජාල කේබල්කරණ (Cat 6 / Cat 6A STP සහ Fiber Optic), සිවිල් Trenching, රාත්‍රී මුර Micro-trenching, ජල විදුලි බලාගාර/වේලි ආරක්ෂාව සහ විශේෂිත CCTV පද්ධති සවි කිරීම.',
+        sec3_tag: 'Micro-Trenching, Fiber & Hydropower/Dam Sites',
+        sec4_badge: 'මාධ්‍ය හා ස්ටුඩියෝ',
+        sec4_title: 'මාධ්‍ය, විකාශන සහ ස්ටුඩියෝ පරිශ්‍ර',
+        sec4_desc: 'ශබ්ද පාලනය කළ (Acoustic) Podcast ස්ටුඩියෝ, ශක්තිමත් Seamless cyclorama ස්ටුඩියෝ බිත්ති සහ නවීන කාර්යාල අභ්‍යන්තර (Interior) නිර්මාණ සහ ඉදිකිරීම්.',
+        sec4_tag: 'Acoustic Podcast Rooms, Cyclorama & Interiors',
+        gal_kicker: 'නිම කළ ව්‍යාපෘති',
+        gal_title: 'ව්‍යාපෘති ගැලරිය (Project Showcase)',
+        gal_sub: 'ව්‍යාපෘති කාණ්ඩය අනුව පෙරහන් කරන්න හෝ ඕනෑම ඡායාරූපයක් මත Click කර විශාලව (Lightbox) විස්තර සහිතව බලන්න.',
+        cat_all: 'සියල්ල (All)',
+        cat_puhulpola: 'පුහුල්පොල ඩෑම් (Puhulpola Dam)',
+        cat_dyaraba: 'ඩයරබා ඩෑම් (Dyaraba Dam)',
+        cat_interior: 'ඉන්ටීරිය ප්‍රොජෙක්ට් (Interior Project)',
+        cat_network: 'Network & CCTV',
+        cat_ecopower: 'Eco Power Hydropower',
+        why_kicker: 'අපගේ ශක්තීන්',
+        why_title: 'අපව තෝරා ගත යුත්තේ ඇයි? (Why Choose Us)',
+        why1_title: 'සම්පූර්ණ ව්‍යාපෘති ක්‍රියාත්මක කිරීම',
+        why1_desc: 'සිවිල් සූදානම, කේබල් යටිතල පහසුකම් සහ පද්ධති ක්‍රියාත්මක කිරීම යන සියල්ල එක් කොන්ත්‍රාත්කරුවකු යටතේ සුමටව සම්බන්ධීකරණය කිරීම (End-to-End Execution).',
+        why2_title: 'ගුණාත්මක ද්‍රව්‍ය සහ ප්‍රමිතීන්',
+        why2_desc: 'දිගුකාලීන භාවිතයට ගැළපෙන විශ්වාසදායක උපාංග, ශක්තිමත් ද්‍රව්‍ය සහ පිළිවෙළට නිමවූ වැඩ (Quality Materials & Standards).',
+        why3_title: 'නම්‍යශීලී භූමි මෙහෙයුම්',
+        why3_desc: 'දිවා/රාත්‍රී වැඩ මුර, තද කාලසටහන් සහ බහු-ස්ථාන ව්‍යාපෘති සම්බන්ධීකරණයේ පළපුරුද්ද (Flexible Site Operations).',
+        why4_title: 'වගකීම් සහිත භාරදීම',
+        why4_desc: 'පැහැදිලි විෂය පථයකට අනුව වැඩ නිම කිරීම, නිසි ලේඛනගත කිරීම සහ විශ්වාසදායක භූමි අධීක්ෂණය (Accountable Project Delivery).',
+        cnt_kicker: 'සම්බන්ධ කර ගන්න',
+        cnt_title: 'සම්බන්ධතා තොරතුරු සහ මිල ගණන් ඉල්ලීම',
+        cnt_sub: 'ඔබගේ ව්‍යාපෘතිය සඳහා මිල ගණන් (Quotation), Site Survey හෝ තාක්ෂණික උපදෙස් ලබා ගැනීමට පහත විස්තර භාවිත කරන්න හෝ පෝරමය පුරවන්න.',
+        lbl_address: 'ලිපිනය (Address)',
+        val_address: 'නො. 339/10, ෆ්ලවර් රෝඩ්, බොරුපන, රත්මලාන<br />No. 339/10, Flower Road, Borupana, Ratmalana',
+        lbl_phone: 'දුරකථන අංකය (Phone)',
+        lbl_email: 'ඊමේල් (Email)',
+        form_title: 'මිල ගණන් / විමසීම් පෝරමය',
+        form_sub: 'ඔබගේ විස්තර ඇතුළත් කර Submit කළ විට සකස් කළ විමසීම සාරාංශගත වන අතර ඔබට කෙළින්ම Email මඟින් යැවීමට හෝ පිටපත් කර ගැනීමට හැකිය.',
+        f_name: 'ඔබගේ නම / ආයතනය *',
+        f_phone: 'දුරකථන අංකය *',
+        f_email: 'ඊමේල් ලිපිනය',
+        f_service: 'අවශ්‍ය සේවාව *',
+        f_msg: 'ව්‍යාපෘති විස්තර / ස්ථානය *',
+        f_submit: 'විමසීම සකසන්න (Prepare Inquiry)',
+        f_copy: 'විස්තර Copy කරන්න',
+        ph_name: 'උදා: රොෂාන් / ABC ආයතනය',
+        ph_phone: '07X-XXXXXXX',
+        ph_email: 'name@company.com',
+        ph_msg: 'ස්ථානය, අවශ්‍ය සේවාවන් සහ ආසන්න විස්තර සඳහන් කරන්න...'
+      },
+      en: {
+        nav_about: 'About Us',
+        nav_services: 'Services',
+        nav_experience: 'Experience',
+        nav_gallery: 'Project Gallery',
+        nav_why: 'Why Us',
+        nav_contact: 'Contact',
+        btn_pdf: 'Save as PDF',
+        hero_badge: 'Trusted Technical & Infrastructure Contracting Partner',
+        hero_tagline: 'Integrated ELV, Security, Network Cabling, Civil Infrastructure & Specialist Construction',
+        hero_desc: 'Delivering dependable, standards-aligned installations across hydropower stations, dam facilities, banking branches, public institutions, and commercial workspaces with strict attention to quality, safety, and schedule discipline.',
+        hero_cta_quote: 'Request a Quote',
+        hero_cta_gallery: 'Explore Project Gallery',
+        hero_cta_services: 'Our Services',
+        hero_card_title: 'Capability Snapshot',
+        stat_branches: 'Bank Branch Alarm Rollouts',
+        stat_ops: 'Day & Night Site Operations',
+        stat_cabling: 'Cat 6 / 6A STP, UTP & Fiber',
+        stat_full: 'End-to-End Turnkey Delivery',
+        about_kicker: 'Company Overview',
+        about_title: 'About Us',
+        about_p1: '<strong>SN Multi-Tech Enterprise (Pvt) Ltd</strong> is a multi-disciplinary technical contracting and infrastructure solutions provider delivering reliable, compliant, and cost-effective installations across commercial, institutional, and specialized environments. From electronic security and structured cabling to civil site works and specialist acoustic or studio builds, we execute projects with strict attention to technical quality, safety, and schedule discipline.',
+        vision_title: 'Vision',
+        vision_desc: 'To be a trusted and preferred technical contracting partner recognized for engineering reliability, workmanship quality, and timely project delivery.',
+        mission_title: 'Mission',
+        mission_desc: 'To deliver practical, durable, and standards-aligned security, cabling, civil, and specialized construction solutions that support our clients\' operational continuity and growth.',
+        services_kicker: 'What We Do',
+        services_title: 'Core Services',
+        services_sub: 'Comprehensive technical contracting from site preparation and cabling to commissioning and interior finishing.',
+        srv1_title: 'CCTV & Electronic Security Systems',
+        srv1_desc: 'Installation and integration of IP and analog surveillance systems (including PTZ and bullet cameras), two-way audio cameras, and commercial security alarm systems.',
+        srv2_title: 'Structured Network & Fiber Cabling',
+        srv2_desc: 'Cat 6 U/UTP and Cat 6A STP cabling, fiber optic laying and termination, and multi-floor equipment rack positioning, patching, and structured cable dressing.',
+        srv3_title: 'Civil & Site Infrastructure Works',
+        srv3_desc: 'Trenching and night-shift micro-trenching, Galvanized Iron (GI) conduit and overhead piping, reinforced concrete bases, and camera/lighting pole erection.',
+        srv4_title: 'Acoustic, Studio & Specialist Interior Works',
+        srv4_desc: 'Acoustic treatment and podcast studio construction, seamless cyclorama walls, commercial ceiling installations, plus custom workstations, glass partitions, and access control office fit-outs.',
+        exp_kicker: 'Proven Track Record',
+        exp_title: 'Key Project Experience & Sector Expertise',
+        exp_sub: 'We deliver specialized technical execution across both direct client engagements and institutional subcontracting partnerships in the following sectors:',
+        sec1_title: 'Banking, Finance & Multi-Branch Rollouts',
+        sec1_desc: 'Executed multi-branch security alarm system rollouts (40+ branches islandwide) and commercial branch CCTV expansions across regional and urban locations.',
+        sec1_tag: 'Alarm Rollouts & Branch CCTV',
+        sec2_badge: 'Public & Institutional',
+        sec2_title: 'Government, Public Institutions & Museums',
+        sec2_desc: 'Delivered structured cabling, multi-floor equipment rack installations, IP camera networks, and outdoor security pole setups for public facilities, museum complexes, and institutional sites.',
+        sec2_tag: 'Structured Cabling, Racks & Security Poles',
+        sec3_badge: 'Commercial & Industrial',
+        sec3_title: 'Commercial, Automotive & Industrial Facilities',
+        sec3_desc: 'Completed complex structured cabling (Cat 6 / Cat 6A STP & Fiber Optic), civil trenching, night-shift micro-trenching, hydropower/dam surveillance, and specialized monitoring installations.',
+        sec3_tag: 'Micro-Trenching, Fiber & Hydropower/Dam Sites',
+        sec4_badge: 'Media & Interiors',
+        sec4_title: 'Media, Broadcast & Studio Environments',
+        sec4_desc: 'Designed and constructed sound-insulated acoustic podcast studios, heavy-duty walk-on seamless cyclorama studio walls, and modern commercial office interiors.',
+        sec4_tag: 'Acoustic Podcast Rooms, Cyclorama & Interiors',
+        gal_kicker: 'Completed Work',
+        gal_title: 'Project Showcase & Gallery',
+        gal_sub: 'Filter by project category or click any photo card to open the full-screen lightbox viewer with detailed captions.',
+        cat_all: 'All Projects',
+        cat_puhulpola: 'Puhulpola Dam',
+        cat_dyaraba: 'Dyaraba Dam',
+        cat_interior: 'Interior Project',
+        cat_network: 'Network & CCTV',
+        cat_ecopower: 'Eco Power Hydropower',
+        why_kicker: 'Our Strengths',
+        why_title: 'Why Choose Us',
+        why1_title: 'End-to-End Execution',
+        why1_desc: 'Seamless coordination between civil preparation, cabling infrastructure, and system commissioning under one contractor.',
+        why2_title: 'Quality Materials & Standards',
+        why2_desc: 'Use of proven components, durable hardware, and neat workmanship suited for long-term operation.',
+        why3_title: 'Flexible Site Operations',
+        why3_desc: 'Experienced in coordinating day and night shifts, tight site schedules, and multi-location rollouts.',
+        why4_title: 'Accountable Project Delivery',
+        why4_desc: 'Clear scope execution, structured documentation, and dependable on-site supervision.',
+        cnt_kicker: 'Get In Touch',
+        cnt_title: 'Contact Information & Quotation Request',
+        cnt_sub: 'Reach out directly or fill in the inquiry form below for project quotations, site surveys, or technical contracting support.',
+        lbl_address: 'Address',
+        val_address: 'No. 339/10, Flower Road, Borupana, Ratmalana<br />නො. 339/10, ෆ්ලවර් රෝඩ්, බොරුපන, රත්මලාන',
+        lbl_phone: 'Phone',
+        lbl_email: 'Email',
+        form_title: 'Inquiry / Quotation Request Form',
+        form_sub: 'Prepare your inquiry details below to copy or launch an email directly to Contractionssn@gmail.com.',
+        f_name: 'Your Name / Organization *',
+        f_phone: 'Phone Number *',
+        f_email: 'Email Address',
+        f_service: 'Required Service *',
+        f_msg: 'Project Details / Site Location *',
+        f_submit: 'Prepare Inquiry',
+        f_copy: 'Copy Summary',
+        ph_name: 'e.g. Roshan / ABC Corporation',
+        ph_phone: '07X-XXXXXXX',
+        ph_email: 'name@company.com',
+        ph_msg: 'Share site location, scope of work, and timeline...'
+      }
+    };
+
+    // Apply language translation across DOM elements
+    function applyLanguage(lang) {
+      currentLang = lang;
+      document.documentElement.lang = lang === 'si' ? 'si' : 'en';
+
+      // Update toggle button label
+      const toggleLabel = document.getElementById('langToggleLabel');
+      toggleLabel.textContent = lang === 'si' ? 'English' : 'සිංහල';
+
+      // Update navbar subtext
+      const navSub = document.getElementById('navSubtext');
+      navSub.textContent = lang === 'si'
+        ? 'ELV • ආරක්ෂක • ජාල • සිවිල් • ඉදිකිරීම්'
+        : 'ELV • Security • Cabling • Civil • Specialist Works';
+
+      // Update elements with data-i18n
+      const dict = I18N[lang];
+      document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key] !== undefined) {
+          el.innerHTML = dict[key];
+        }
+      });
+
+      // Update form placeholders
+      document.getElementById('clientName').placeholder = dict.ph_name;
+      document.getElementById('clientPhone').placeholder = dict.ph_phone;
+      document.getElementById('clientEmail').placeholder = dict.ph_email;
+      document.getElementById('clientMessage').placeholder = dict.ph_msg;
+
+      // Re-render gallery with updated language captions
+      renderGallery();
+    }
+
+    function toggleLanguage() {
+      applyLanguage(currentLang === 'si' ? 'en' : 'si');
+    }
+
+    // Mobile menu controls
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobileMenu');
+      const openIcon = document.getElementById('menuIconOpen');
+      const closeIcon = document.getElementById('menuIconClose');
+      const isHidden = menu.classList.contains('hidden');
+      if (isHidden) {
+        menu.classList.remove('hidden');
+        openIcon.classList.add('hidden');
+        closeIcon.classList.remove('hidden');
+      } else {
+        menu.classList.add('hidden');
+        openIcon.classList.remove('hidden');
+        closeIcon.classList.add('hidden');
+      }
+    }
+
+    function closeMobileMenu() {
+      const menu = document.getElementById('mobileMenu');
+      const openIcon = document.getElementById('menuIconOpen');
+      const closeIcon = document.getElementById('menuIconClose');
+      menu.classList.add('hidden');
+      openIcon.classList.remove('hidden');
+      closeIcon.classList.add('hidden');
+    }
+
+    // Filter gallery by category
+    function setGalleryCategory(category) {
+      currentCategory = category;
+      document.querySelectorAll('.filter-btn').forEach((btn) => {
+        const isActive = btn.getAttribute('data-category') === category;
+        if (isActive) {
+          btn.className = 'filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition cursor-pointer bg-navy-900 text-white shadow';
+        } else {
+          btn.className = 'filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition cursor-pointer bg-white text-slate-700 hover:bg-slate-100 border border-slate-200';
+        }
+      });
+      renderGallery();
+    }
+
+    // Render gallery cards
+    function renderGallery() {
+      const grid = document.getElementById('galleryGrid');
+      const badge = document.getElementById('galleryCountBadge');
+
+      visibleGalleryItems = currentCategory === 'all'
+        ? PROJECT_ITEMS
+        : PROJECT_ITEMS.filter((item) => item.category === currentCategory);
+
+      badge.textContent = currentLang === 'si'
+        ? `පින්තූර ${visibleGalleryItems.length}ක් පෙන්වයි`
+        : `Showing ${visibleGalleryItems.length} project photos`;
+
+      grid.innerHTML = visibleGalleryItems.map((item, idx) => {
+        const title = item.title[currentLang];
+        const caption = item.caption[currentLang];
+        const catText = item.catLabel[currentLang];
+        const viewHint = currentLang === 'si' ? 'විශාලව බලන්න →' : 'View Full Photo →';
+
+        return `
+          <article
+            onclick="openLightbox(${idx})"
+            class="gallery-card group rounded-2xl bg-white border border-slate-200 overflow-hidden shadow-sm hover:border-amber-500/70 cursor-pointer flex flex-col justify-between"
+          >
+            <div>
+              <div class="overflow-hidden bg-slate-100 relative">
+                <img
+                  src="${item.img}"
+                  alt="${escapeHtml(title)}"
+                  loading="lazy"
+                  onerror="this.src='https://placehold.co/800x600/0b1c2e/fbbf24?text=SN+Multi-Tech+Project';"
+                  class="gallery-img"
+                />
+                <span class="absolute top-3 left-3 px-2.5 py-1 rounded-lg bg-navy-950/80 backdrop-blur-sm text-amber-300 text-[11px] font-bold">
+                  ${escapeHtml(catText)}
+                </span>
+              </div>
+              <div class="p-5">
+                <h3 class="font-display text-base sm:text-lg font-bold text-navy-900 group-hover:text-amber-700 transition-colors">
+                  ${escapeHtml(title)}
+                </h3>
+                <p class="mt-2 text-slate-600 text-xs sm:text-sm leading-relaxed">
+                  ${escapeHtml(caption)}
+                </p>
+              </div>
+            </div>
+            <div class="px-5 pb-4 pt-2 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-navy-800">
+              <span>SN Multi-Tech Enterprise</span>
+              <span class="text-amber-600 group-hover:translate-x-0.5 transition-transform">${viewHint}</span>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    // Lightbox Viewer controls
+    function openLightbox(index) {
+      if (index < 0 || index >= visibleGalleryItems.length) return;
+      activeLightboxIndex = index;
+      const item = visibleGalleryItems[index];
+
+      document.getElementById('lightboxCategory').textContent = item.catLabel[currentLang];
+      document.getElementById('lightboxTitle').textContent = item.title[currentLang];
+      document.getElementById('lightboxCaption').textContent = item.caption[currentLang];
+
+      const imgEl = document.getElementById('lightboxImg');
+      imgEl.src = item.img;
+      imgEl.alt = item.title[currentLang];
+
+      document.getElementById('lightboxModal').classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox() {
+      document.getElementById('lightboxModal').classList.add('hidden');
+      document.body.style.overflow = '';
+      activeLightboxIndex = -1;
+    }
+
+    function navigateLightbox(delta) {
+      if (!visibleGalleryItems.length) return;
+      const nextIdx = (activeLightboxIndex + delta + visibleGalleryItems.length) % visibleGalleryItems.length;
+      openLightbox(nextIdx);
+    }
+
+    function handleBackdropClick(event) {
+      if (event.target.id === 'lightboxModal') {
+        closeLightbox();
+      }
+    }
+
+    // Keyboard navigation for Lightbox
+    document.addEventListener('keydown', (e) => {
+      const modal = document.getElementById('lightboxModal');
+      if (modal.classList.contains('hidden')) return;
+      if (e.key === 'Escape') closeLightbox();
+      if (e.key === 'ArrowRight') navigateLightbox(1);
+      if (e.key === 'ArrowLeft') navigateLightbox(-1);
+    });
+
+    // Inquiry / Quotation form handling
+    function buildInquiryText() {
+      const name = document.getElementById('clientName').value.trim();
+      const phone = document.getElementById('clientPhone').value.trim();
+      const email = document.getElementById('clientEmail').value.trim();
+      const service = document.getElementById('serviceType').value;
+      const message = document.getElementById('clientMessage').value.trim();
+
+      return [
+        'Inquiry for: SN Multi-Tech Enterprise (Pvt) Ltd',
+        `Name / Organization: ${name || '-'}`,
+        `Phone: ${phone || '-'}`,
+        `Email: ${email || '-'}`,
+        `Service: ${service}`,
+        `Details: ${message || '-'}`
+      ].join('\n');
+    }
+
+    function handleQuoteSubmit(event) {
+      event.preventDefault();
+      const summary = buildInquiryText();
+      const feedback = document.getElementById('formFeedback');
+      const feedbackText = document.getElementById('formFeedbackText');
+      const mailtoLink = document.getElementById('mailtoLink');
+
+      const subject = encodeURIComponent('Project Inquiry / Quotation - SN Multi-Tech Enterprise (Pvt) Ltd');
+      const body = encodeURIComponent(summary);
+      mailtoLink.href = `mailto:Contractionssn@gmail.com?subject=${subject}&body=${body}`;
+
+      feedbackText.textContent = currentLang === 'si'
+        ? `ඔබගේ විමසීම සකස් කර ඇත:\n\n${summary}`
+        : `Your inquiry summary is ready:\n\n${summary}`;
+
+      feedback.classList.remove('hidden');
+    }
+
+    function copyInquirySummary() {
+      const summary = buildInquiryText();
+      const feedback = document.getElementById('formFeedback');
+      const feedbackText = document.getElementById('formFeedbackText');
+
+      try {
+        const tempInput = document.createElement('textarea');
+        tempInput.value = summary;
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        document.execCommand('copy');
+        document.body.removeChild(tempInput);
+
+        feedbackText.textContent = currentLang === 'si'
+          ? `විමසීම් විස්තර Clipboard වෙත Copy කරන ලදී:\n\n${summary}`
+          : `Inquiry details copied to clipboard:\n\n${summary}`;
+        feedback.classList.remove('hidden');
+      } catch (err) {
+        feedbackText.textContent = summary;
+        feedback.classList.remove('hidden');
+      }
+    }
+
+    // Print / Save as PDF helper
+    function handlePrintPdf() {
+      window.print();
+    }
+
+    // Safe HTML escape helper
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    // Initialize default language (Sinhala) and render gallery on load
+    document.addEventListener('DOMContentLoaded', () => {
+      applyLanguage('si');
+    });
+  </script>
+</body>
+</html>
